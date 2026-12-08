@@ -1836,7 +1836,80 @@
     .disclaimer-btn:hover{background:rgba(255,255,255,0.15);border-color:#fff;}
     @media(max-width:500px){.skin-ingr-grid{grid-template-columns:1fr;}.skin-modal-hdr{padding-right:48px;}}
 
-    </style>
+    
+    /* ── SKIN & HAIR QUIZ ── */
+    .quiz-section { background: linear-gradient(135deg, #fbf1f4 0%, var(--warm-white) 55%, #f3ede4 100%); padding: 56px 5% 52px; }
+    .quiz-wrap { max-width: 860px; margin: 0 auto; }
+    .quiz-wrap .section-sub { margin-bottom: 1.6rem; }
+    .quiz-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:-0.6rem 0 1.6rem; }
+    .quiz-chips span { background:#fff; border:1px solid var(--rose-light); border-radius:999px; padding:6px 14px; font-size:0.78rem; color:var(--text-light); }
+    .quiz-tabs { display:flex; justify-content:center; gap:10px; margin-bottom:1.2rem; }
+    .quiz-tab { font-family:'Montserrat',sans-serif; font-size:0.85rem; padding:10px 22px; border-radius:999px; border:1.5px solid var(--rose); background:#fff; color:var(--bark); cursor:pointer; font-weight:500; }
+    .quiz-tab.active { background:var(--bark); border-color:var(--bark); color:#fff; }
+    .quiz-card { background:#fff; border-radius:18px; box-shadow:0 8px 30px rgba(139,58,88,0.08); padding:28px 26px; text-align:left; }
+    .quiz-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px 20px; }
+    .quiz-field label { display:block; font-size:0.82rem; font-weight:600; color:var(--bark); margin-bottom:6px; }
+    .quiz-field select, .quiz-field textarea { width:100%; box-sizing:border-box; font-family:'Montserrat',sans-serif; font-size:16px; padding:11px 12px; border:1.5px solid var(--rose-light); border-radius:10px; background:var(--warm-white); color:var(--text); }
+    .quiz-field select:focus { outline:none; border-color:var(--rose); }
+    .quiz-field select.quiz-missing { border-color:#d9534f; }
+    .quiz-error { color:#c0392b; font-size:0.8rem; margin-top:12px; display:none; }
+    .quiz-go { margin-top:20px; width:100%; border:none; cursor:pointer; font-size:0.95rem; }
+    .quiz-note { font-size:0.72rem; color:var(--text-light); text-align:center; margin-top:14px; line-height:1.5; }
+    .quiz-result { display:none; }
+    #skin-quiz, #quizResult { scroll-margin-top: 80px; }
+    .quiz-result.show { display:block; }
+    .quiz-result h3 { font-size:1.7rem; color:var(--bark); margin:0 0 6px; }
+    .quiz-profile { font-size:0.9rem; color:var(--text); line-height:1.6; margin-bottom:18px; }
+    .quiz-routine { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:18px; }
+    .quiz-routine-box { background:var(--cream); border-radius:12px; padding:14px 16px; }
+    .quiz-routine-box h4 { font-family:'Montserrat',sans-serif; font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--rose); margin:0 0 8px; font-weight:700; }
+    .quiz-routine-box ol { margin:0; padding-left:18px; font-size:0.84rem; line-height:1.65; color:var(--text); }
+    .quiz-tips { background:#fff8ec; border-left:3px solid var(--gold); border-radius:8px; padding:10px 14px; font-size:0.82rem; line-height:1.6; margin-bottom:20px; color:var(--text); }
+    .quiz-tips ul { margin:4px 0 0; padding-left:18px; }
+    .quiz-sub { font-family:'Montserrat',sans-serif; font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--bark); font-weight:700; margin:18px 0 10px; }
+    .quiz-products { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; }
+    .quiz-prod { display:flex; gap:10px; align-items:center; border:1px solid var(--rose-light); border-radius:12px; padding:8px; background:#fff; }
+    .quiz-prod img { width:58px; height:58px; object-fit:cover; border-radius:8px; flex-shrink:0; background:var(--cream); }
+    .quiz-prod-info { flex:1; min-width:0; }
+    .quiz-prod-name { font-size:0.8rem; font-weight:600; color:var(--text); line-height:1.3; }
+    .quiz-prod-role { font-size:0.7rem; color:var(--text-light); }
+    .quiz-prod-price { font-size:0.8rem; color:var(--bark); font-weight:600; margin-top:2px; }
+    .quiz-prod-btns { display:flex; gap:6px; margin-top:5px; flex-wrap:wrap; }
+    .quiz-prod-btns button { font-family:'Montserrat',sans-serif; font-size:0.7rem; padding:4px 10px; border-radius:999px; cursor:pointer; border:1px solid var(--rose); background:#fff; color:var(--bark); }
+    .quiz-prod-btns button.quiz-add { background:var(--rose); color:#fff; }
+    .quiz-prod-btns button.quiz-add.done { background:#6a9a6a; border-color:#6a9a6a; }
+    .quiz-pack { margin-top:18px; background:linear-gradient(135deg,#f2f7ef,#fff); border:1px dashed #9cbf9c; border-radius:12px; padding:12px 14px; font-size:0.84rem; line-height:1.55; }
+    .quiz-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .quiz-actions > * { flex:1 1 220px; text-align:center; justify-content:center; border:none; cursor:pointer; font-size:0.88rem; }
+    .quiz-wa { display:inline-flex; align-items:center; gap:8px; background:#25D366; color:#fff; text-decoration:none; border-radius:999px; padding:13px 20px; font-family:'Montserrat',sans-serif; font-weight:500; }
+    .quiz-again { background:none; border:none; color:var(--text-light); text-decoration:underline; cursor:pointer; font-size:0.82rem; margin-top:14px; display:block; margin-left:auto; margin-right:auto; }
+    .quiz-lang { display:flex; justify-content:center; margin-bottom:14px; }
+    .quiz-lang button { font-family:'Montserrat',sans-serif; font-size:0.74rem; padding:6px 16px; border:1px solid var(--rose); background:#fff; color:var(--bark); cursor:pointer; }
+    .quiz-lang button:first-child { border-radius:999px 0 0 999px; }
+    .quiz-lang button:last-child { border-radius:0 999px 999px 0; }
+    .quiz-lang button.active { background:var(--rose); color:#fff; }
+    .quiz-extra { margin-top:16px; }
+    .quiz-field textarea { resize:vertical; }
+    .quiz-ai { margin-top:22px; border:1.5px solid var(--rose-light); border-radius:14px; padding:16px; background:var(--cream); text-align:center; }
+    .quiz-ai h4 { margin:0 0 6px; font-size:1.2rem; color:var(--bark); }
+    .quiz-ai p, .quiz-ai ol { font-size:0.84rem; line-height:1.6; color:var(--text); }
+    .quiz-ai ol { text-align:left; max-width:420px; margin:10px auto 14px; padding-left:20px; }
+    .quiz-ai-btn { display:inline-block; background:var(--bark); color:#fff; text-decoration:none; border-radius:999px; padding:13px 24px; font-family:'Montserrat',sans-serif; font-size:0.88rem; font-weight:500; }
+    .quiz-ai-copy { display:block; margin:10px auto 0; background:none; border:none; text-decoration:underline; color:var(--bark); cursor:pointer; font-size:0.8rem; }
+    .quiz-ai small { display:block; margin-top:10px; font-size:0.72rem; line-height:1.5; color:var(--text-light); }
+    @media (max-width: 1150px) { li.nav-quiz { display:none; } }
+    .quiz-ai-send { margin-top:16px; background:#fff; border:2px solid #25D366; border-radius:12px; padding:14px; }
+    .quiz-ai-send strong { display:block; font-size:0.86rem; color:var(--bark); line-height:1.5; }
+    .quiz-ai-send p { margin:8px 0; }
+    .quiz-ai-num { font-size:1.25rem; font-weight:700; color:var(--bark); margin-bottom:10px; letter-spacing:0.03em; }
+    @media (max-width: 640px) {
+      .quiz-section { padding: 44px 16px 40px; }
+      .quiz-card { padding: 22px 16px; }
+      .quiz-grid, .quiz-routine { grid-template-columns: 1fr; }
+      .quiz-products { grid-template-columns: 1fr; }
+      .quiz-tab { padding: 9px 16px; font-size: 0.8rem; }
+    }
+  </style>
 </head>
 <body>
 
@@ -1864,6 +1937,7 @@
           <a href="#products" onclick="filterProducts('Combos & Gifts',null)">Combos &amp; Gifts</a>
         </div>
       </li>
+      <li class="nav-quiz"><a href="#skin-quiz">Skin Quiz</a></li>
       <li><a href="#how-to-order">How to Order</a></li>
       <li><a href="#contact">Contact</a></li>
       <li>
@@ -1910,6 +1984,7 @@
             WhatsApp Me
           </a>
           <a href="#products" class="btn-outline">View Products</a>
+          <a href="#skin-quiz" class="btn-outline">✨ Free Skin Quiz</a>
         </div>
       </div>
       <div class="hero-photo-wrap">
@@ -2029,6 +2104,58 @@
       <span class="brand-statement-badge">100% Natural</span>
     </div>
   </div>
+
+
+  <!-- Skin & Hair Quiz -->
+  <section class="quiz-section" id="skin-quiz">
+    <div class="quiz-wrap">
+      <div class="text-center">
+        <p class="section-tag" data-af="Gratis · Neem 1 minuut">Free · Takes 1 minute</p>
+        <h2 class="section-title" data-af="Vind Jou Perfekte Pamperlang-roetine">Find Your Perfect Pamperlang Routine</h2>
+        <p class="section-sub" data-af="Beantwoord ’n paar vinnige vrae en kry ’n persoonlike vel- of haarroetine met die Pamperlang-produkte wat jou die beste pas.">Answer a few quick questions and get a personal skin or hair routine with the Pamperlang products that suit you best.</p>
+        <div class="quiz-chips"><span data-af="🌿 Persoonlike roetine">🌿 Personal routine</span><span data-af="✨ Produkvoorstelle">✨ Product picks</span><span data-af="🤍 Stuur vir Riette">🤍 Send to Riette</span></div>
+        <div class="quiz-lang"><button type="button" id="quizLangAf" onclick="quizSetLang('af')">Afrikaans</button><button type="button" id="quizLangEn" onclick="quizSetLang('en')">English</button></div>
+        <div class="quiz-tabs">
+          <button class="quiz-tab active" id="quizTabSkin" onclick="quizShowTab('skin')" data-af="🌸 Veltoets">🌸 Skin Quiz</button>
+          <button class="quiz-tab" id="quizTabHair" onclick="quizShowTab('hair')" data-af="💇‍♀️ Haartoets">💇‍♀️ Hair Quiz</button>
+        </div>
+      </div>
+
+      <div class="quiz-card" id="quizSkinForm">
+        <div class="quiz-grid">
+          <div class="quiz-field"><label for="qSkinType" data-af="Hoe voel jou vel gewoonlik?">How does your skin usually feel?</label>
+            <select id="qSkinType"><option value="" data-af="Kies…">Choose…</option><option value="dry" data-af="Droog">Dry</option><option value="oily" data-af="Olierig">Oily</option><option value="combo" data-af="Kombinasie (olierige T-sone)">Combination (oily T-zone)</option><option value="normal" data-af="Normaal">Normal</option><option value="sensitive" data-af="Sensitief">Sensitive</option><option value="unsure" data-af="Ek is nie seker nie">I'm not sure</option></select></div>
+          <div class="quiz-field"><label for="qSkinGoal" data-af="Wat wil jy die graagste verbeter?">What would you most like to improve?</label>
+            <select id="qSkinGoal"><option value="" data-af="Kies…">Choose…</option><option value="hydration" data-af="Hidrasie / droogheid">Hydration / dryness</option><option value="glow" data-af="Dowwe vel en glans">Dull skin &amp; glow</option><option value="tone" data-af="Oneweredige kleur / donker kolle">Uneven tone / dark spots</option><option value="lines" data-af="Fyn lyntjies / anti-veroudering">Fine lines / anti-aging</option><option value="breakouts" data-af="Puisies / vlekke">Breakouts / blemishes</option><option value="redness" data-af="Rooiheid / sensitiewe vel">Redness / sensitive skin</option><option value="routine" data-af="Ek wil net ’n beter roetine hê">I just want a better routine</option></select></div>
+          <div class="quiz-field"><label for="qSkinSens" data-af="Hoe reageer jou vel op nuwe produkte?">How does your skin react to new products?</label>
+            <select id="qSkinSens"><option value="" data-af="Kies…">Choose…</option><option value="rarely" data-af="Selde geïrriteerd">Rarely irritated</option><option value="sometimes" data-af="Soms sensitief">Sometimes sensitive</option><option value="often" data-af="Dikwels sensitief">Often sensitive</option><option value="unknown" data-af="Ek weet nie">I don't know</option></select></div>
+          <div class="quiz-field"><label for="qSkinRoutine" data-af="Jou huidige velsorgroetine">Your current skincare routine</label>
+            <select id="qSkinRoutine"><option value="" data-af="Kies…">Choose…</option><option value="none" data-af="Niks / baie min produkte">None / very few products</option><option value="basic" data-af="Net ’n reiniger en bevogtiger">Just a cleanser and moisturiser</option><option value="several" data-af="Ek gebruik reeds verskeie produkte">I already use several products</option></select></div>
+        </div>
+        <div class="quiz-field quiz-extra"><label for="qSkinExtra" data-af="Enigiets anders wat Riette moet weet? (opsioneel)">Anything else Riette should know? (optional)</label>
+          <textarea id="qSkinExtra" rows="2" maxlength="300" data-af-ph="bv. allergieë, swanger, produkte wat jy reeds gebruik" placeholder="e.g. allergies, pregnant, products you already use"></textarea></div>
+        <div class="quiz-error" id="quizSkinError" data-af="Beantwoord asseblief al vier vrae 🌸">Please answer all four questions 🌸</div>
+        <button class="btn-primary quiz-go" onclick="quizRunSkin()" data-af="✨ Wys my velroetine">✨ Show My Skin Routine</button>
+        <p class="quiz-note" data-af="Dit is ’n vriendelike riglyn, nie ’n mediese diagnose nie. Doen altyd eers ’n toets op ’n klein kolletjie vel.">This is a friendly guide, not a medical diagnosis. Always do a patch test before using a new product.</p>
+      </div>
+
+      <div class="quiz-card" id="quizHairForm" style="display:none;">
+        <div class="quiz-grid">
+          <div class="quiz-field"><label for="qHairType" data-af="Jou haartipe">Your hair type</label>
+            <select id="qHairType"><option value="" data-af="Kies…">Choose…</option><option value="straight" data-af="Reguit">Straight</option><option value="wavy" data-af="Golwend">Wavy</option><option value="curly" data-af="Krullerig">Curly</option><option value="coily" data-af="Styf gekrul / kroes">Coily / kinky</option><option value="fine" data-af="Fyn">Fine</option><option value="thick" data-af="Dik">Thick</option><option value="unsure" data-af="Ek is nie seker nie">I'm not sure</option></select></div>
+          <div class="quiz-field"><label for="qHairGoal" data-af="Wat wil jy verbeter?">What would you like to improve?</label>
+            <select id="qHairGoal"><option value="" data-af="Kies…">Choose…</option><option value="dry" data-af="Droë hare">Dry hair</option><option value="frizz" data-af="Pluiserigheid">Frizz</option><option value="breakage" data-af="Breek / gesplete punte">Breakage / split ends</option><option value="oily" data-af="Olierige kopvel">Oily scalp</option><option value="dryscalp" data-af="Droë of skilferige kopvel">Dry or flaky scalp</option><option value="loss" data-af="Haarverlies / yl hare">Hair loss / thinning</option><option value="general" data-af="Algemeen gesonde hare">General healthy hair</option></select></div>
+        </div>
+        <div class="quiz-field quiz-extra"><label for="qHairExtra" data-af="Enigiets anders wat Riette moet weet? (opsioneel)">Anything else Riette should know? (optional)</label>
+          <textarea id="qHairExtra" rows="2" maxlength="300" data-af-ph="bv. allergieë, swanger, produkte wat jy reeds gebruik" placeholder="e.g. allergies, pregnant, products you already use"></textarea></div>
+        <div class="quiz-error" id="quizHairError" data-af="Beantwoord asseblief albei vrae 💇‍♀️">Please answer both questions 💇‍♀️</div>
+        <button class="btn-primary quiz-go" onclick="quizRunHair()" data-af="✨ Wys my haarroetine">✨ Show My Hair Routine</button>
+        <p class="quiz-note" data-af="Dit is ’n vriendelike riglyn, nie ’n mediese diagnose nie. Laat ’n dokter kyk na skielike of erge haarverlies.">This is a friendly guide, not a medical diagnosis. Sudden or heavy hair loss should be checked by a doctor.</p>
+      </div>
+
+      <div class="quiz-card quiz-result" id="quizResult"></div>
+    </div>
+  </section>
 
   <!-- CLEARANCE BANNER -->
 
@@ -4201,6 +4328,394 @@ const backToTopBtn = document.getElementById('backToTop');
     document.getElementById('disclaimerOverlay').classList.remove('open');
     document.body.style.overflow = '';
   }
+  </script>
+
+  <script>
+  // ── SKIN & HAIR QUIZ ──
+  (function () {
+    const AGENT = 'Riette', WA = '27712305401';
+    // name = exact product-card name on this page; size = which size option to use; info = SKIN_INFO key
+    const P = {
+      wash:     { name: 'Face Wash Gel 100ml', info: 'face-wash-gel' },
+      micellar: { name: '2-in-1 Micellar Water & Toner 50ml', info: 'micellar-toner' },
+      toner:    { name: 'Facial Toner with Witch Hazel', info: 'toner' },
+      rose:     { name: 'Rose Water 50ml', info: 'rose-water' },
+      vitc:     { name: 'Natural Vit C Glow Serum 30ml', info: 'vit-c-serum' },
+      hyal:     { name: 'Wrinkle Filler Serum 30ml', info: 'hyaluronic-serum' },
+      retinol:  { name: 'Natural Retinol 30ml', info: 'retinol' },
+      botox:    { name: 'Natural Botox Roller 10ml', info: 'natural-botox' },
+      acneR:    { name: 'Acne Roller 10ml', info: 'acne-roller' },
+      acneC:    { name: 'Acne Cream with Tea Tree Oil 50g', info: 'acne-cream' },
+      hydro:    { name: 'Hydro Boosting & Anti Aging Face Cream 50g', info: 'hydro-face-cream' },
+      collagen: { name: 'Collagen Day / Night Cream', info: 'collagen-day-night' },
+      eye:      { name: 'Collagen Eye Cream', info: 'collagen-eye' },
+      tissue:   { name: 'Tissue Oil for Face & Body 50ml', info: 'tissue-oil' },
+      scrub:    { name: 'Facial Scrub 50g', info: 'facial-scrub' },
+      lip:      { name: 'Lip Balm', info: 'lip-balm' },
+      packBasic:{ name: 'Basic Skincare Sample Pack' },
+      packAge:  { name: 'Anti-Aging / Dry Skin Sample Pack' },
+      packAcne: { name: 'Acne / Oily Skin Sample Pack' },
+      packPig:  { name: 'Pigmentation Sample Pack' },
+      charS:    { name: 'Activated Charcoal Shampoo', size: '200ml' },
+      charC:    { name: 'Activated Charcoal Conditioner', size: '200ml' },
+      twoIn1:   { name: '2-in-1 Conditioning Shampoo', size: '200ml' },
+      ckS:      { name: 'Collagen & Keratin Shampoo', size: '200ml' },
+      ckC:      { name: 'Collagen & Keratin Conditioner', size: '200ml' },
+      growth:   { name: 'Hair Growth Oil 50ml' },
+      castor:   { name: 'Castor Oil', size: '50ml' },
+      cpowder:  { name: 'Collagen Powder 150g' }
+    };
+
+    let lang = 'af';
+    const L = function (en, af) { return lang === 'af' ? af : en; };
+
+    function findCard(name) {
+      let found = null;
+      document.querySelectorAll('.product-card').forEach(function (c) {
+        const n = c.querySelector('.product-name');
+        if (!found && n && n.textContent.trim() === name) found = c;
+      });
+      return found;
+    }
+    // Reads the live card so prices and pictures always match the shop
+    function lookup(key) {
+      const p = P[key], card = findCard(p.name);
+      if (!card) return null;
+      const oc = card.getAttribute('onclick') || '';
+      const m = oc.match(/openModal\('([^']*)','([^']*)','((?:[^'\\]|\\.)*)','([^']*)'/);
+      let price = (card.querySelector('.product-price') || {}).textContent || '';
+      price = (price.match(/R\d+/) || [''])[0];
+      if (p.size) {
+        const sm = oc.match(new RegExp("\\['" + p.size + "','(R\\d+)'\\]"));
+        if (sm) price = sm[1];
+      }
+      const img = card.querySelector('img');
+      return { key: key, cardName: p.name, cartName: m ? m[3].replace(/\\'/g, "'") : p.name,
+               price: price, size: p.size || null, img: img ? img.getAttribute('src') : '', info: p.info || null };
+    }
+
+    let current = null; // { title, profile, am, pm, tips, core:[{key,role}], extras:[{key,role}], pack:{key,why} }
+
+    window.quizShowTab = function (which) {
+      document.getElementById('quizTabSkin').classList.toggle('active', which === 'skin');
+      document.getElementById('quizTabHair').classList.toggle('active', which === 'hair');
+      document.getElementById('quizSkinForm').style.display = which === 'skin' ? '' : 'none';
+      document.getElementById('quizHairForm').style.display = which === 'hair' ? '' : 'none';
+      document.getElementById('quizResult').classList.remove('show');
+      current = null;
+    };
+
+    window.quizSetLang = function (l) {
+      lang = l;
+      const sec = document.getElementById('skin-quiz');
+      sec.querySelectorAll('[data-af]').forEach(function (el) {
+        if (!el.dataset.en) el.dataset.en = el.textContent;
+        el.textContent = l === 'af' ? el.dataset.af : el.dataset.en;
+      });
+      sec.querySelectorAll('[data-af-ph]').forEach(function (el) {
+        if (!el.dataset.enPh) el.dataset.enPh = el.placeholder;
+        el.placeholder = l === 'af' ? el.dataset.afPh : el.dataset.enPh;
+      });
+      document.getElementById('quizLangAf').classList.toggle('active', l === 'af');
+      document.getElementById('quizLangEn').classList.toggle('active', l === 'en');
+      if (current) (current.kind === 'Hair' ? quizRunHair : quizRunSkin)(true);
+    };
+
+    function vals(ids, errId) {
+      const out = {}; let ok = true;
+      ids.forEach(function (id) {
+        const el = document.getElementById(id);
+        el.classList.toggle('quiz-missing', !el.value);
+        if (!el.value) ok = false;
+        out[id] = el.value;
+      });
+      document.getElementById(errId).style.display = ok ? 'none' : 'block';
+      return ok ? out : null;
+    }
+    function label(id) { const el = document.getElementById(id); return el.options[el.selectedIndex].text; }
+
+    window.quizRunSkin = function (stay) {
+      const v = vals(['qSkinType', 'qSkinGoal', 'qSkinSens', 'qSkinRoutine'], 'quizSkinError');
+      if (!v) return;
+      const type = v.qSkinType, goal = v.qSkinGoal, sens = v.qSkinSens, routine = v.qSkinRoutine;
+      const sensitive = type === 'sensitive' || sens === 'often' || goal === 'redness';
+      const oily = type === 'oily' || type === 'combo' || goal === 'breakouts';
+      const dry = type === 'dry' || goal === 'hydration';
+
+      const cleanser = (sensitive || dry) ? 'micellar' : 'wash';
+      const toner = cleanser === 'micellar' ? 'rose' : 'toner';
+      let amSerum = null, pmSerum = null;
+      if (goal === 'hydration') { amSerum = 'hyal'; pmSerum = 'hyal'; }
+      else if (goal === 'glow') { amSerum = 'vitc'; pmSerum = 'hyal'; }
+      else if (goal === 'tone') { amSerum = 'vitc'; pmSerum = 'retinol'; }
+      else if (goal === 'lines') { amSerum = 'hyal'; pmSerum = sensitive ? 'botox' : 'retinol'; }
+      else if (goal === 'breakouts') { amSerum = null; pmSerum = 'acneC'; }
+      else if (goal === 'redness') { amSerum = 'hyal'; pmSerum = 'tissue'; }
+      else { amSerum = 'vitc'; pmSerum = 'hyal'; }
+      const cream = (goal === 'lines') ? 'collagen' : 'hydro';
+
+      const n = function (k) { return lookup(k) ? lookup(k).cartName : P[k].name; };
+      const am = [n(cleanser) + (cleanser === 'micellar' ? L(' — cleanse & tone', ' — reinig en verfris') : L(' — cleanse', ' — reinig')),
+                  cleanser === 'micellar' ? n('rose') + L(' — refresh & hydrate', ' — verfris en hidreer') : n('toner') + L(' — tone & tighten pores', ' — verfris en verfyn porieë')];
+      if (amSerum) am.push(n(amSerum) + L(' — 2–3 drops', ' — 2–3 druppels'));
+      if (goal === 'breakouts') am.push(n('acneR') + L(' — roll on blemishes only', ' — rol net op puisies'));
+      am.push(n(cream) + L(' — moisturise', ' — bevogtig'));
+      const pm = [n(cleanser) + L(' — remove the day', ' — verwyder die dag se vuil'), cleanser === 'micellar' ? n('rose') : n('toner')];
+      if (pmSerum) pm.push(n(pmSerum) + (pmSerum === 'acneC' ? L(' — thin layer on problem areas', ' — dun lagie op probleemareas') : ''));
+      if (goal === 'lines') pm.push(n('eye') + L(' — tap gently around the eyes', ' — tik sag om die oë'));
+      pm.push(n(cream) + (dry ? L(' + 2 drops ', ' + meng 2 druppels ') + n('tissue') + L(' mixed in', ' in') : ''));
+
+      const core = [{ key: cleanser, role: cleanser === 'micellar' ? L('Cleanse & tone', 'Reinig en verfris') : L('Cleanse', 'Reinig') },
+                    { key: toner, role: toner === 'rose' ? L('Refresh & hydrate', 'Verfris en hidreer') : L('Tone', 'Verfris') }];
+      const serums = [amSerum, pmSerum].filter(function (s, i, a) { return s && a.indexOf(s) === i; });
+      const serumItems = serums.map(function (s) { return { key: s, role: s === 'acneC' ? L('Treat breakouts', 'Behandel puisies') : (s === 'retinol' || s === 'botox' ? L('Night treatment', 'Nagbehandeling') : (s === 'tissue' ? L('Soothe & nourish', 'Kalmeer en voed') : 'Serum')) }; });
+      core.push({ key: cream, role: L('Moisturise', 'Bevogtig') });
+      const extras = [];
+      if (routine === 'none') { serumItems.forEach(function (s) { s.role += L(' — add after 2 weeks', ' — voeg by na 2 weke'); extras.push(s); }); }
+      else serumItems.forEach(function (s) { core.splice(core.length - 1, 0, s); });
+      if (goal === 'breakouts') (routine === 'none' ? extras : core).push({ key: 'acneR', role: L('Spot treatment', 'Kolbehandeling') });
+      if (goal === 'lines') extras.push({ key: 'eye', role: L('Eye area', 'Oogarea') });
+      if (dry && pmSerum !== 'tissue') extras.push({ key: 'tissue', role: L('Extra nourishment', 'Ekstra voeding') });
+      if (!sensitive) extras.push({ key: 'scrub', role: L('Exfoliate 1–2× a week', 'Skrop 1–2× per week') });
+      if (dry) extras.push({ key: 'lip', role: L('Soft lips', 'Sagte lippe') });
+
+      let pack = { key: 'packBasic', why: L('a complete little starter routine', '’n volledige klein beginnersroetine') };
+      if (goal === 'tone') pack = { key: 'packPig', why: L('made for uneven tone and dark marks', 'gemaak vir oneweredige kleur en donker merke') };
+      else if (oily) pack = { key: 'packAcne', why: L('made for oily and blemish-prone skin', 'gemaak vir olierige vel wat maklik puisies kry') };
+      else if (goal === 'lines' || dry) pack = { key: 'packAge', why: L('made for dry and mature skin', 'gemaak vir droë en ryper vel') };
+
+      const tips = [];
+      if (sensitive) tips.push(L('Your skin sounds sensitive — patch test each new product on your inner arm for 24 hours, and introduce one product at a time.', 'Jou vel klink sensitief — toets elke nuwe produk vir 24 uur aan die binnekant van jou arm, en begin een produk op ’n slag.'));
+      if (sensitive) tips.push(L('Skip scrubs for now and pat (don\'t rub) your skin dry.', 'Los skropmiddels vir eers en dep (moenie vryf nie) jou vel droog.'));
+      if (routine === 'none') tips.push(L('Start simple: cleanse, tone and moisturise morning and night for two weeks, then add a serum.', 'Begin eenvoudig: reinig, verfris en bevogtig oggend en aand vir twee weke, en voeg dan ’n serum by.'));
+      if (routine === 'several') tips.push(L('Swap one product at a time so you can see what works for you.', 'Vervang een produk op ’n slag sodat jy kan sien wat vir jou werk.'));
+      if (pmSerum === 'retinol') tips.push(L('Use the Natural Retinol at night only, and protect your skin from the sun during the day. If you are pregnant or breastfeeding, ask your doctor before using it.', 'Gebruik die Natural Retinol net saans, en beskerm jou vel teen die son in die dag. As jy swanger is of borsvoed, vra eers jou dokter.'));
+      if (oily) tips.push(L('Oily skin still needs moisture — a light cream helps your skin make less oil.', 'Olierige vel het steeds vog nodig — ’n ligte room help jou vel om minder olie te maak.'));
+      if (goal === 'glow' || goal === 'tone') tips.push(L('Vitamin C works best in the morning, under your moisturiser.', 'Vitamien C werk die beste soggens, onder jou bevogtiger.'));
+      tips.push(L('Drink plenty of water and give a new routine 4–6 weeks to show results.', 'Drink baie water en gee ’n nuwe roetine 4–6 weke om resultate te wys.'));
+
+      const typeTxt = label('qSkinType').toLowerCase();
+      current = {
+        kind: 'Skin',
+        title: L('🌸 Your Personal Skin Routine', '🌸 Jou persoonlike velroetine'),
+        profile: L('You told us:', 'Jy het gesê:') + ' <strong>' + [label('qSkinType'), label('qSkinGoal'), label('qSkinSens')].map(esc).join('</strong> · <strong>') + '</strong>. ' +
+                 L('Here\'s a gentle, natural routine for you:', 'Hier is ’n sagte, natuurlike roetine vir jou:'),
+        answers: [L('Skin: ', 'Vel: ') + label('qSkinType'), L('Goal: ', 'Doel: ') + label('qSkinGoal'), L('Reacts: ', 'Reaksie: ') + label('qSkinSens'), L('Routine: ', 'Roetine: ') + label('qSkinRoutine')],
+        extra: document.getElementById('qSkinExtra').value.trim(),
+        am: am, pm: pm, amTitle: L('☀️ Morning', '☀️ Oggend'), pmTitle: L('🌙 Evening', '🌙 Aand'),
+        tips: tips, core: core, extras: extras, pack: pack
+      };
+      render(stay === true);
+    };
+
+    window.quizRunHair = function (stay) {
+      const v = vals(['qHairType', 'qHairGoal'], 'quizHairError');
+      if (!v) return;
+      const type = v.qHairType, goal = v.qHairGoal;
+      const curly = type === 'curly' || type === 'coily' || type === 'thick';
+      let core = [], extras = [], wash = [], treat = [], tips = [];
+      if (goal === 'oily') {
+        core = [{ key: 'charS', role: L('Deep-clean the scalp', 'Diep skoon kopvel') }, { key: 'charC', role: L('Condition lengths', 'Versorg die lengtes') }];
+        wash = [L('Shampoo with ', 'Was met ') + P.charS.name + L(' — massage into the scalp', ' — masseer in die kopvel'), P.charC.name + L(' — mid-lengths to ends only', ' — net van die middel tot by die punte')];
+        treat = [L('Wash every 2–3 days rather than daily — over-washing makes the scalp produce more oil', 'Was elke 2–3 dae eerder as daagliks — te veel was laat die kopvel meer olie maak')];
+        tips.push(L('Rinse with lukewarm (not hot) water to calm an oily scalp.', 'Spoel met lou (nie warm nie) water om ’n olierige kopvel te kalmeer.'));
+      } else if (goal === 'dryscalp') {
+        core = [{ key: 'twoIn1', role: L('Gentle wash', 'Sagte was') }, { key: 'tissue', role: L('Scalp massage oil', 'Masseerolie vir kopvel') }, { key: 'charC', role: L('Helps with flakes', 'Help met skilfers') }];
+        wash = [L('Wash with ', 'Was met ') + P.twoIn1.name, P.charC.name + L(' — leave on 2 minutes, then rinse', ' — los vir 2 minute en spoel uit')];
+        treat = [L('Before washing: massage a few drops of ', 'Voor jy was: masseer ’n paar druppels ') + P.tissue.name + L(' into the scalp, leave 20 minutes', ' in die kopvel en los vir 20 minute')];
+        tips.push(L('Avoid very hot water and harsh shampoos — they dry the scalp out further.', 'Vermy baie warm water en sterk sjampoes — dit droog die kopvel verder uit.'));
+      } else if (goal === 'loss') {
+        core = [{ key: 'growth', role: L('Scalp treatment', 'Kopvelbehandeling') }, { key: 'ckS', role: L('Strengthen', 'Versterk') }, { key: 'ckC', role: L('Repair & protect', 'Herstel en beskerm') }];
+        extras = [{ key: 'cpowder', role: L('Hair, skin & nails from within', 'Hare, vel en naels van binne') }, { key: 'castor', role: L('Brows, lashes & edges', 'Winkbroue, wimpers en haarlyn') }];
+        wash = [L('Wash with ', 'Was met ') + P.ckS.name, L('Condition with ', 'Versorg met ') + P.ckC.name];
+        treat = [L('3× a week: massage ', '3× per week: masseer ') + P.growth.name + L(' into the scalp for 5 minutes — leave overnight or at least 1 hour', ' vir 5 minute in die kopvel — los oornag of ten minste 1 uur')];
+        tips.push(L('Sudden or patchy hair loss can have a medical cause — please see a doctor if it continues.', 'Skielike of kolle haarverlies kan ’n mediese oorsaak hê — sien asseblief ’n dokter as dit aanhou.'));
+        tips.push(L('Be gentle: avoid tight ponytails and brushing wet hair.', 'Wees sag: vermy stywe poniesterte en moenie nat hare borsel nie.'));
+      } else if (goal === 'breakage') {
+        core = [{ key: 'ckS', role: L('Strengthen', 'Versterk') }, { key: 'ckC', role: L('Repair', 'Herstel') }, { key: 'growth', role: L('Weekly oil treatment', 'Weeklikse oliebehandeling') }];
+        extras = [{ key: 'cpowder', role: L('Strength from within', 'Krag van binne') }];
+        wash = [L('Wash with ', 'Was met ') + P.ckS.name, L('Condition with ', 'Versorg met ') + P.ckC.name + L(' — leave on 3 minutes', ' — los vir 3 minute')];
+        treat = [L('Once a week: warm a little ', 'Een keer per week: maak ’n bietjie ') + P.growth.name + L(' between your palms and work through the ends', ' in jou handpalms warm en werk dit deur die punte')];
+        tips.push(L('Use a wide-tooth comb and limit heat styling while your hair recovers.', 'Gebruik ’n kam met wye tande en minder hitte terwyl jou hare herstel.'));
+      } else if (goal === 'dry' || goal === 'frizz') {
+        core = [{ key: 'ckS', role: L('Gentle, strengthening wash', 'Sagte, versterkende was') }, { key: 'ckC', role: L('Moisture & smoothness', 'Vog en gladheid') }, { key: 'tissue', role: L('Seal the ends', 'Verseël die punte') }];
+        wash = [L('Wash with ', 'Was met ') + P.ckS.name, L('Condition with ', 'Versorg met ') + P.ckC.name];
+        treat = [L('After washing: 2–3 drops of ', 'Na die was: 2–3 druppels ') + P.tissue.name + L(' on damp ends to seal in moisture', ' op klam punte om vog in te hou')];
+        tips.push(goal === 'frizz' ? L('Pat hair dry with a cotton T-shirt instead of rubbing with a towel — it reduces frizz.', 'Dep jou hare droog met ’n katoen-T-hemp in plaas van met ’n handdoek te vryf — dit verminder pluiserigheid.') : L('Wash less often and always condition the lengths.', 'Was minder gereeld en versorg altyd die lengtes.'));
+      } else {
+        if (curly) {
+          core = [{ key: 'ckS', role: L('Wash', 'Was') }, { key: 'ckC', role: L('Condition', 'Versorg') }];
+          wash = [L('Wash with ', 'Was met ') + P.ckS.name, L('Condition with ', 'Versorg met ') + P.ckC.name];
+        } else {
+          core = [{ key: 'twoIn1', role: L('Wash & condition in one', 'Was en versorg in een') }];
+          wash = [L('Wash with ', 'Was met ') + P.twoIn1.name + L(' — shampoo and conditioner in one step', ' — sjampoe en versorger in een stap')];
+        }
+        extras = [{ key: 'growth', role: L('Weekly scalp treat', 'Weeklikse bederf vir die kopvel') }];
+        treat = [L('Once a week: a relaxing scalp massage with a few drops of ', 'Een keer per week: ’n ontspannende kopvelmassering met ’n paar druppels ') + P.growth.name];
+      }
+      if (curly && goal !== 'dry' && goal !== 'frizz' && goal !== 'oily' && !core.concat(extras).some(function (i) { return i.key === 'tissue'; }))
+        extras.push({ key: 'tissue', role: L('Seal in moisture', 'Hou vog in') });
+      if (type === 'fine') tips.push(L('Fine hair: keep oils and conditioner away from the roots so your hair stays light.', 'Fyn hare: hou olie en versorger weg van die wortels sodat jou hare lig bly.'));
+      if (curly) tips.push(L('Curly and thick hair loves moisture — detangle with conditioner in, using your fingers or a wide-tooth comb.', 'Krullerige en dik hare is lief vir vog — kam knope uit terwyl die versorger in is, met jou vingers of ’n kam met wye tande.'));
+      tips.push(L('Give your new routine 4–6 weeks — healthy hair takes a little patience.', 'Gee jou nuwe roetine 4–6 weke — gesonde hare vra ’n bietjie geduld.'));
+
+      current = {
+        kind: 'Hair',
+        title: L('💇‍♀️ Your Personal Hair Routine', '💇‍♀️ Jou persoonlike haarroetine'),
+        profile: L('You told us:', 'Jy het gesê:') + ' <strong>' + [label('qHairType'), label('qHairGoal')].map(esc).join('</strong> · <strong>') + '</strong>. ' + L('Here\'s your natural hair-care routine:', 'Hier is jou natuurlike haarsorgroetine:'),
+        answers: [L('Hair: ', 'Hare: ') + label('qHairType'), L('Goal: ', 'Doel: ') + label('qHairGoal')],
+        extra: document.getElementById('qHairExtra').value.trim(),
+        am: wash, pm: treat, amTitle: L('🚿 Wash day', '🚿 Wasdag'), pmTitle: L('✨ Treatment', '✨ Behandeling'),
+        tips: tips, core: core, extras: extras, pack: null
+      };
+      render(stay === true);
+    };
+
+    function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+    function prodHtml(item, idx, group) {
+      const p = lookup(item.key);
+      if (!p) return '';
+      return '<div class="quiz-prod">' +
+        (p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.cartName) + '" loading="lazy">' : '') +
+        '<div class="quiz-prod-info"><div class="quiz-prod-name">' + esc(p.cartName) + '</div>' +
+        '<div class="quiz-prod-role">' + esc(item.role) + (p.size ? ' · ' + esc(p.size) : '') + '</div>' +
+        '<div class="quiz-prod-price">' + esc(p.price) + '</div>' +
+        '<div class="quiz-prod-btns"><button class="quiz-add" onclick="quizAdd(\'' + group + '\',' + idx + ',this)">' + L('+ Add', '+ Voeg by') + '</button>' +
+        '<button onclick="quizView(\'' + group + '\',' + idx + ')">' + L('View', 'Kyk') + '</button></div></div></div>';
+    }
+    function total(list) {
+      return list.reduce(function (t, i) { const p = lookup(i.key); return t + (p ? parseInt(p.price.replace(/\D/g, '')) || 0 : 0); }, 0);
+    }
+
+    function render(stay) {
+      const c = current, box = document.getElementById('quizResult');
+      let h = '<h3>' + c.title + '</h3><p class="quiz-profile">' + c.profile + '</p>' +
+        '<div class="quiz-routine"><div class="quiz-routine-box"><h4>' + c.amTitle + '</h4><ol>' + c.am.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div>' +
+        '<div class="quiz-routine-box"><h4>' + c.pmTitle + '</h4><ol>' + c.pm.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div></div>' +
+        '<div class="quiz-tips"><strong>' + L('💡 Tips for you', '💡 Wenke vir jou') + '</strong><ul>' + c.tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>' +
+        '<div class="quiz-sub">' + L('Your routine — R', 'Jou roetine — R') + total(c.core) + '</div><div class="quiz-products" id="quizCoreProds">' + c.core.map(function (i, k) { return prodHtml(i, k, 'core'); }).join('') + '</div>';
+      if (c.extras.length) h += '<div class="quiz-sub">' + L('Nice extras', 'Lekker ekstras') + '</div><div class="quiz-products">' + c.extras.map(function (i, k) { return prodHtml(i, k, 'extras'); }).join('') + '</div>';
+      if (c.pack) {
+        const pk = lookup(c.pack.key);
+        if (pk) h += '<div class="quiz-pack">🧴 <strong>' + L('Want to try first?', 'Wil jy eers probeer?') + '</strong> <strong>' + esc(pk.cartName) + '</strong> (' + esc(pk.price) + ') ' + L('has trial sizes — ', 'het toetsgroottes — ') + '' + esc(c.pack.why) + '.' +
+          '<div class="quiz-prod-btns" style="margin-top:8px;"><button class="quiz-add" onclick="quizAdd(\'pack\',0,this)">' + L('+ Add sample pack', '+ Voeg toetspakkie by') + '</button><button onclick="quizView(\'pack\',0)">' + L('View', 'Kyk') + '</button></div></div>';
+      }
+      h += '<div class="quiz-actions"><button class="btn-primary" onclick="quizAddAll(this)">' + L('🛍️ Add my routine to my order', '🛍️ Voeg my roetine by my bestelling') + '</button>' +
+        '<a class="quiz-wa" href="' + waLink() + '" target="_blank" rel="noopener">' + L('💬 Send my results to ', '💬 Stuur my resultate vir ') + AGENT + '</a></div>' +
+        aiBox() +
+        '<button class="quiz-again" onclick="quizAgain()">' + L('↺ Start again', '↺ Begin weer') + '</button>' +
+        '<p class="quiz-note">' + L('This is a friendly guide, not a medical diagnosis. Always patch test new products, and see a doctor for skin or scalp conditions that worry you.', 'Dit is ’n vriendelike riglyn, nie ’n mediese diagnose nie. Toets nuwe produkte eers, en sien ’n dokter oor vel- of kopvelprobleme wat jou pla.') + '</p>';
+      box.innerHTML = h;
+      box.classList.add('show');
+      document.getElementById('quizSkinForm').style.display = 'none';
+      document.getElementById('quizHairForm').style.display = 'none';
+      if (!stay) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function itemFor(group, idx) { return group === 'pack' ? { key: current.pack.key } : current[group][idx]; }
+    function addOne(key) {
+      const p = lookup(key);
+      if (p && typeof addToCart === 'function') addToCart(p.cartName, p.price, null, p.img, p.size);
+    }
+    window.quizAdd = function (group, idx, btn) {
+      addOne(itemFor(group, idx).key);
+      if (btn) { btn.textContent = L('✓ Added', '✓ Bygevoeg'); btn.classList.add('done'); }
+    };
+    window.quizAddAll = function (btn) {
+      current.core.forEach(function (i) { addOne(i.key); });
+      document.querySelectorAll('#quizCoreProds .quiz-add').forEach(function (b) { b.textContent = L('✓ Added', '✓ Bygevoeg'); b.classList.add('done'); });
+      if (btn) btn.textContent = L('✓ Added — open My Order to send', '✓ Bygevoeg — maak My Order oop om te stuur');
+      if (typeof openCart === 'function') setTimeout(openCart, 400);
+    };
+    window.quizView = function (group, idx) {
+      const p = lookup(itemFor(group, idx).key);
+      if (!p) return;
+      if (p.info && typeof openSkinInfo === 'function' && typeof SKIN_INFO !== 'undefined' && SKIN_INFO[p.info]) openSkinInfo(p.info);
+      else if (typeof jumpToProduct === 'function') jumpToProduct(p.cardName);
+    };
+    window.quizAgain = function () {
+      quizShowTab(current && current.kind === 'Hair' ? 'hair' : 'skin');
+      document.getElementById('skin-quiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    function line(i) {
+      const p = lookup(i.key);
+      return p ? '• ' + p.cartName + (p.size ? ' (' + p.size + ')' : '') + ' — ' + p.price : null;
+    }
+    function lines(list) { return list.map(line).filter(Boolean); }
+
+    function waLink() {
+      const c = current;
+      const kind = c.kind === 'Hair' ? L('Hair Quiz', 'Haartoets') : L('Skin Quiz', 'Veltoets');
+      let m = [L('Hi ' + AGENT + '! I did the ' + kind + ' on your website 🌸', 'Hallo ' + AGENT + '! Ek het die ' + kind + ' op jou webwerf gedoen 🌸'), '', c.answers.join('\n')];
+      if (c.extra) m.push(L('Also: ', 'Ook: ') + c.extra);
+      m = m.concat(['', L('Suggested routine:', 'Voorgestelde roetine:')], lines(c.core));
+      if (c.extras.length) m = m.concat(['', L('Extras:', 'Ekstras:')], lines(c.extras));
+      m.push('', L('Can you help me with these? I can send a photo too 📸', 'Kan jy my help hiermee? Ek kan ook ’n foto stuur 📸'));
+      return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(m.join('\n'));
+    }
+
+    // Instructions that ChatGPT opens with. Products and prices are read live from the shop.
+    function aiPrompt() {
+      const c = current, hair = c.kind === 'Hair';
+      const keys = hair
+        ? ['charS', 'charC', 'twoIn1', 'ckS', 'ckC', 'growth', 'castor', 'tissue', 'cpowder']
+        : ['wash', 'micellar', 'toner', 'rose', 'vitc', 'hyal', 'retinol', 'botox', 'acneR', 'acneC', 'hydro', 'collagen', 'eye', 'tissue', 'scrub', 'lip', 'packBasic', 'packAge', 'packAcne', 'packPig'];
+      const list = lines(keys.map(function (k) { return { key: k }; }));
+      const what = hair ? L('hair and scalp', 'hare en kopvel') : L('skin', 'vel');
+      return [
+        L('📸 FIRST UPLOAD A PHOTO with the +, then press the arrow. (You do not need to change the text below.)',
+          '📸 LAAI EERS ’N FOTO OP met die +, en druk dan die pyltjie. (Jy hoef niks aan die teks hieronder te verander nie.)'),
+        '',
+        L('Hi! I would like some advice about my ' + what + '. Please look at my photo.',
+          'Hallo! Ek wil graag raad hê oor my ' + what + '. Kyk asseblief na my foto.'),
+        L('1. Tell me in simple words what you see. This is beauty advice, not a medical diagnosis.', '1. Sê vir my in eenvoudige taal wat jy sien. Dis skoonheidsraad, nie ’n mediese diagnose nie.'),
+        L('2. Suggest an easy routine using ONLY the products on the list below, with the names and prices exactly as written. Name NO other product or brand, not even sunscreen. If a step has no product on the list, leave that step out.',
+          '2. Stel ’n maklike roetine voor met NET die produkte op die lys hieronder, met die name en pryse presies so. Noem GEEN ander produk of handelsmerk nie, ook nie sonskerm nie. As daar nie ’n produk op die lys is vir ’n stap nie, los daardie stap uit.'),
+        L('3. Answer in plain text only. Show NO pictures and do not search the web.', '3. Antwoord net in gewone teks. Wys GEEN prente nie en moenie op die internet soek nie.'),
+        L('4. If something looks like a doctor should see it, say so.', '4. As iets lyk of ’n dokter daarna moet kyk, sê so.'),
+        L('5. At the end, write a short message that I can copy and send to ' + AGENT + ' on WhatsApp: https://wa.me/' + WA + ' . Start the message exactly like this: "Hi ' + AGENT + '! I did the ' + (hair ? 'hair' : 'skin') + ' quiz on your website. This is ChatGPT’s suggestion, please check if it is right for me:" Then list what you would suggest I order for my ' + (hair ? 'hair' : 'skin') + ' type, with the prices.',
+          '5. Skryf aan die einde ’n kort boodskap wat ek kan kopieer en vir ' + AGENT + ' stuur op WhatsApp: https://wa.me/' + WA + ' . Begin die boodskap presies so: "Hallo ' + AGENT + '! Ek het die ' + (hair ? 'haartoets' : 'veltoets') + ' op jou webblad gedoen. Hierdie is ChatGPT se voorstel, kyk asseblief of dit reg is vir my:" Lys dan wat jy sou voorstel ek bestel vir my tipe ' + (hair ? 'hare' : 'vel') + ', met die pryse.'),
+        L('Reply in English.', 'Antwoord in Afrikaans.'),
+        '', L('My answers:', 'My antwoorde:'), c.answers.join('\n') + (c.extra ? '\n' + L('Also: ', 'Ook: ') + c.extra : ''),
+        '', L('Products:', 'Produkte:')
+      ].concat(list).join('\n');
+    }
+
+    const PHONE = '0' + WA.slice(2, 4) + ' ' + WA.slice(4, 7) + ' ' + WA.slice(7);
+
+    function aiBox() {
+      const hair = current.kind === 'Hair';
+      return '<div class="quiz-ai"><h4>' + L('📸 Want an AI photo analysis too?', '📸 Wil jy ook ’n AI-foto-analise hê?') + '</h4>' +
+        '<p>' + L('It uses ChatGPT, with the instructions already written for you.', 'Dit gebruik ChatGPT, met die instruksies reeds vir jou geskryf.') + '</p>' +
+        '<ol><li>' + L('Tap the button below. ChatGPT opens with a message already typed for you', 'Druk die knoppie hieronder. ChatGPT maak oop met ’n boodskap wat reeds vir jou getik is') + '</li>' +
+        '<li>' + (hair ? L('Do not change it. Tap + and upload a clear photo of your hair', 'Moenie dit verander nie. Druk + en laai ’n duidelike foto van jou hare op')
+                       : L('Do not change it. Tap + and upload a clear photo of your face', 'Moenie dit verander nie. Druk + en laai ’n duidelike foto van jou gesig op')) + '</li>' +
+        '<li>' + L('Press the arrow to send, and your analysis appears', 'Druk die pyltjie om te stuur, en jou analise verskyn') + '</li>' +
+        '</ol>' +
+        '<a class="quiz-ai-btn" href="https://chatgpt.com/?q=' + encodeURIComponent(aiPrompt()) + '" target="_blank" rel="noopener noreferrer">' + L('✨ Open ChatGPT', '✨ Maak ChatGPT oop') + '</a>' +
+        '<button type="button" class="quiz-ai-copy" onclick="quizCopy(this)">' + L('Instructions not there? Copy them and paste into ChatGPT', 'Staan die instruksies nie daar nie? Kopieer en plak dit in ChatGPT') + '</button>' +
+        '<div class="quiz-ai-send"><strong>' + L('📋 IMPORTANT: ChatGPT does not send anything to ' + AGENT, '📋 BELANGRIK: ChatGPT stuur niks vir ' + AGENT + ' nie') + '</strong>' +
+        '<p>' + L('To order, COPY the short message at the end of ChatGPT’s answer and PASTE it into WhatsApp to ' + AGENT + '. The message says it is ChatGPT’s suggestion, so ' + AGENT + ' can check it for you:', 'Om te bestel, KOPIEER die kort boodskap onderaan ChatGPT se antwoord en PLAK dit in WhatsApp aan ' + AGENT + '. Die boodskap sê dit is ChatGPT se voorstel, sodat ' + AGENT + ' dit vir jou kan nagaan:') + '</p>' +
+        '<div class="quiz-ai-num">' + PHONE + '</div>' +
+        '<a class="quiz-wa" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + L('💬 Open ' + AGENT + '’s WhatsApp', '💬 Maak ' + AGENT + ' se WhatsApp oop') + '</a></div>' +
+        '<small>' + L('Free to use. ChatGPT may ask you to sign up for a free account. Your photo goes to ChatGPT, not to ' + AGENT + '. AI can make mistakes, so check with ' + AGENT + ' before you buy.',
+                      'Gratis om te gebruik. ChatGPT mag jou vra om gratis te registreer. Jou foto gaan na ChatGPT, nie na ' + AGENT + ' nie. AI kan foute maak, so vra eers vir ' + AGENT + ' voor jy koop.') + '</small></div>';
+    }
+
+    window.quizCopy = function (btn) {
+      const text = aiPrompt();
+      const done = function () { btn.textContent = L('✓ Copied — now paste it into ChatGPT', '✓ Gekopieer — plak dit nou in ChatGPT'); };
+      const fallback = function () {
+        const t = document.createElement('textarea');
+        t.value = text; document.body.appendChild(t); t.select();
+        const ok = document.execCommand('copy'); t.remove();
+        if (ok) done();
+      };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    };
+
+    quizSetLang('af');
+  })();
   </script>
 </body>
 </html>
