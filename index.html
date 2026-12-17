@@ -57,6 +57,21 @@
     }
     .top-announce-bar a:hover { text-decoration: underline; }
 
+    .holiday-notice a { display: block; white-space: normal; }
+    .holiday-notice u { white-space: nowrap; }
+    body.has-notice nav { top: var(--notice-h); }
+    body.has-notice .hero { margin-top: calc(70px + var(--notice-h)); }
+    @media (max-width: 768px) { body.has-notice .hero { margin-top: calc(62px + var(--notice-h)); } }
+    html { scroll-padding-top: var(--notice-h, 0px); }
+    .special-badge.sold-out { background: #f6eaea; color: #9b3b3b; border-color: #e0b4b4; }
+    .fragrance-swatch:disabled, .modal-actions .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
+
+    .nav-links a, .nav-links button { white-space: nowrap; }
+    @media (max-width: 1350px) { .nav-links { gap: 1rem !important; } nav .nav-links a, nav .nav-links button { letter-spacing: 0.03em !important; } }
+
+    .nav-logo { white-space: nowrap; }
+    @media (min-width: 769px) and (max-width: 1180px) { nav { padding: 0 2% !important; } .nav-links { gap: 0.65rem !important; } nav .nav-links a, nav .nav-links button { font-size: 0.68rem !important; padding-left: 0.6rem !important; padding-right: 0.6rem !important; } .nav-logo { font-size: 1.1rem !important; } }
+
     /* ── NAV ── */
     nav {
       position: fixed;
@@ -1567,7 +1582,7 @@
       .modal-actions .btn-outline { width: 100%; justify-content: center; text-align: center; }
 
       /* Cart — bigger and easier to read on mobile */
-      .cart-drawer { width: 100vw; }
+      .cart-drawer { width: 100vw; right: -110vw; }
       .cart-item { gap: 1rem; padding: 1.2rem 0; }
       .cart-item-img { width: 80px; height: 80px; border-radius: 14px; }
       .cart-item-name { font-size: 1.15rem; white-space: normal; line-height: 1.3; }
@@ -1915,6 +1930,9 @@
 
   <!-- MAINTENANCE OVERLAY — remove this block when ready to go live -->
 
+  <!-- Holiday notice — Pamperlang closed until 4 Jan 2027 -->
+  <div class="top-announce-bar holiday-notice" id="holidayNotice" data-hide-after="2027-01-03T23:59:59+02:00"><a href="https://wa.me/27712305401?text=Hi%20Riette!%20What%20do%20you%20have%20in%20stock%20over%20the%20holidays%3F" target="_blank" rel="noopener">🎄 Pamperlang is closed for the holidays and reopens on 4 January 2027. <u>Message me to ask what I have in stock.</u></a></div>
+
   <!-- Nav -->
   <nav>
     <div class="nav-logo">Pamper <span>by Riette</span></div>
@@ -1989,55 +2007,6 @@
       </div>
       <div class="hero-photo-wrap">
         <div class="photo-frame"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Kerskous Bederfies — Christmas mini combos (hides itself after 15 Dec 2026) -->
-  <section class="promo-banner-section" id="kerskous-combos" data-hide-after="2026-12-15T23:59:59+02:00" style="background: linear-gradient(135deg, #f2f7ef 0%, #fffbfb 55%, #fbe9ee 100%); padding-bottom: 1.8rem;">
-    <div style="display:flex; gap:2rem; justify-content:center; align-items:center; flex-wrap:wrap; max-width:1000px; margin:0 auto;">
-      <div style="flex:1 1 300px; max-width:460px;">
-        <img src="kerskous-bederf-combos.jpeg" alt="Pamperlang Kerskous Bederfies mini combos — Perfume R199, Rooibos R299, Trio jars R180" class="promo-banner-img">
-      </div>
-      <div style="flex:1 1 300px; max-width:460px; text-align:center;">
-        <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.18em; color:#8B3A58;">🎄 KERSKOUS BEDERFIES 🎁</div>
-        <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(1.8rem,6vw,2.6rem); line-height:1.1; color:#2D5F3F; margin:0.5rem 0;">Christmas Mini Combos</h2>
-        <p style="font-family:'Montserrat',sans-serif; font-size:0.9rem; line-height:1.6; color:#5a4a50; margin:0 0 1rem;">Small gifts, big pampering! The perfect little present for under the tree. Limited quantities until 15 December.</p>
-        <div style="display:flex; flex-direction:column; gap:0.6rem; align-items:center;">
-          <a href="#products" onclick="jumpToProduct('Kerskous Perfume Bederf Combo')" class="btn-primary">Perfume Combo — R199</a>
-          <a href="#products" onclick="jumpToProduct('Kerskous Rooibos Bederf Combo')" class="btn-primary">Rooibos Combo — R299</a>
-          <a href="#products" onclick="jumpToProduct('Kerskous Trio Jar Bederf Combo')" class="btn-primary">Trio Jar Combo — R180</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Mega Sale 2026 (1 Nov - 6 Dec) — hides itself after the end date -->
-  <section class="promo-banner-section" id="mega-sale-row" data-until="2026-12-06T23:59:59+02:00" style="background: linear-gradient(135deg, #fbf1f4 0%, #fffbfb 60%, #f2cdd6 100%); padding-bottom: 1.5rem;">
-    <div style="display:flex; gap:2rem; justify-content:center; align-items:center; flex-wrap:wrap; max-width:1000px; margin:0 auto;">
-      <div style="flex:1 1 300px; max-width:460px;">
-        <img src="mega-sale-2026.jpg" alt="Pamperlang Mega Sale — 20% off the whole Pamperlang range, 1 November to 6 December" class="promo-banner-img">
-      </div>
-      <div style="flex:1 1 300px; max-width:460px; text-align:center;">
-        <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.18em; color:#8B3A58;">🎄 MEGA SALE 🎄</div>
-        <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(1.9rem,6vw,2.8rem); line-height:1.1; color:#2D5F3F; margin:0.5rem 0;">20% off the whole Pamperlang range</h2>
-        <div style="font-family:'Montserrat',sans-serif; font-weight:600; font-size:0.95rem; color:#8B3A58;">1 November – 6 December 2026</div>
-        <p style="font-family:'Montserrat',sans-serif; font-size:0.9rem; line-height:1.6; color:#5a4a50; margin:0.9rem 0 0.4rem;">For the first time ever, the Mega Sale is open to everyone — not just agents. Get ready for Christmas and spoil yourself! 💗</p>
-        <p style="font-family:'Montserrat',sans-serif; font-size:0.78rem; line-height:1.5; color:#7a6a70; margin:0 0 0.5rem;">Fairy Bags are already on special reduced prices and are not part of the 20% off.</p>
-        <div class="promo-countdown" data-from="2026-11-01T00:00:00+02:00" data-until="2026-12-06T23:59:59+02:00"></div>
-        <div style="margin-top:1rem;"><a href="#products" class="btn-primary">Shop the Mega Sale</a></div>
-      </div>
-    </div>
-    <div id="xmas-offer" data-until="2026-11-30T23:59:59+02:00" style="max-width:900px; margin:1.8rem auto 0; display:flex; gap:1.6rem; align-items:center; justify-content:center; flex-wrap:wrap;">
-      <div style="flex:1 1 280px; max-width:400px;">
-        <img src="kersfees-aanbod-2026.jpeg" alt="Pamperlang Kersfees-aanbod — gratis Floral Tote Bag saam met bestellings bo R999, 15 tot 30 November" class="promo-banner-img">
-      </div>
-      <div style="flex:1 1 280px; max-width:440px; background:#fff; border:2px dashed #C8708A; border-radius:18px; padding:1.1rem 1.3rem; text-align:center; box-shadow:0 6px 24px rgba(139,58,88,0.10);">
-        <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.16em; color:#8B3A58;">🎄 KERSFEES-AANBOD · CHRISTMAS OFFER 🎁</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(1.4rem,4.6vw,1.9rem); line-height:1.2; color:#2D5F3F; margin:0.4rem 0;">Free Floral Tote Bag worth R120</div>
-        <p style="font-family:'Montserrat',sans-serif; font-size:0.88rem; line-height:1.6; color:#5a4a50; margin:0.3rem 0;">Order between <strong>15 and 30 November</strong> and get a FREE Floral Tote Bag when your order is <strong>R999 or more after your Mega Sale discount</strong>. Mega Sale discount included — available on all products! ✨</p>
-        <p style="font-family:'Montserrat',sans-serif; font-size:0.74rem; line-height:1.5; color:#7a6a70; margin:0.3rem 0 0.5rem;">While stock lasts. Bags cannot be bought separately. Patterns cannot be chosen and are allocated at Pamperlang's discretion.</p>
-        <div class="promo-countdown" data-from="2026-11-15T00:00:00+02:00" data-until="2026-11-30T23:59:59+02:00"></div>
       </div>
     </div>
   </section>
@@ -2612,13 +2581,14 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Health & Wellness" onclick="openModal('product-card-18.jpeg','Health & Wellness','Castor Oil','R69 – R139','A miracle multi-use oil — promotes hair growth, moisturises skin, and nourishes nails.','50ml / 100ml / 200ml','Pure Castor Oil · Hair growth · Skin · Nails',null,[['50ml','R69'],['100ml','R95'],['200ml','R139']])">
+      <div class="product-card" data-category="Health & Wellness" onclick="openModal('product-card-18.jpeg','Health & Wellness','Castor Oil','R69 – R95','A miracle multi-use oil — promotes hair growth, moisturises skin, and nourishes nails.','50ml / 100ml / 200ml','Pure Castor Oil · Hair growth · Skin · Nails',null,[['50ml','R69'],['100ml','R95'],['200ml','R139']])">
         <div class="product-img"><img src="product-card-18.jpeg" alt="Castor Oil"/></div>
         <div class="product-info">
           <div class="product-category">Health & Wellness</div>
+          <span class="special-badge sold-out">200ml sold out</span>
           <div class="product-name">Castor Oil</div>
           <div class="product-desc">Multi-use miracle oil — promotes hair growth, moisturises skin and nails.</div>
-          <div class="product-footer"><span class="product-price">R69 – R139</span><button class="product-btn">View</button></div>
+          <div class="product-footer"><span class="product-price">R69 – R95</span><button class="product-btn">View</button></div>
         </div>
       </div>
 
@@ -2677,17 +2647,18 @@
         <div class="product-img"><img src="collagen-powder-capsules-photo.jpeg" alt="Pure Bovine Collagen Capsules 120"/></div>
         <div class="product-info">
           <div class="product-category">Health &amp; Wellness</div>
+          <span class="special-badge sold-out">Sold out</span>
           <div class="product-name">Pure Bovine Collagen Capsules 120</div>
           <div class="product-desc">120 capsules — stronger hair and nails, joint mobility, gut health and muscle maintenance.</div>
           <div class="product-footer"><span class="product-price">R320</span><button class="product-btn">View</button></div>
         </div>
       </div>
 
-      <div class="product-card" data-category="Health & Wellness" onclick="openModal('collagen-capsules-packet-120.png','Health & Wellness','Collagen Capsules Packet 120','R245','Our new lightweight packet format — the same trusted Pamperlang collagen capsules, now in convenient resealable packaging.','120 capsules','Pure Collagen · Resealable packet · New!')">
+      <div class="product-card" data-category="Health & Wellness" onclick="openModal('collagen-capsules-packet-120.png','Health & Wellness','Collagen Capsules Packet 120','R245','Our new lightweight packet format — the same trusted Pamperlang collagen capsules, now in convenient resealable packaging.','120 capsules','Pure Collagen · Resealable packet')">
         <div class="product-img"><img src="collagen-capsules-packet-120.png" alt="Collagen Capsules Packet 120"/></div>
         <div class="product-info">
           <div class="product-category">Health &amp; Wellness</div>
-          <span class="special-badge">✨ New!</span>
+          <span class="special-badge sold-out">Sold out</span>
           <div class="product-name">Collagen Capsules Packet 120</div>
           <div class="product-desc">New lightweight packet format — the same trusted collagen capsules, resealable packaging.</div>
           <div class="product-footer"><span class="product-price">R245</span><button class="product-btn">View</button></div>
@@ -2758,7 +2729,6 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/Pink_White_and_Beige_Elegant_Salon__Spa_Instagram_Post_1-thumbnail-600x600.png" alt="Hormone Balance Roller"/></div>
         <div class="product-info">
           <div class="product-category">Health & Wellness</div>
-          <span class="special-badge">✨ New</span>
           <div class="product-name">Hormone Balance Roller 10ml</div>
           <div class="product-desc">Witch Hazel, Clary Sage, Lavender and Peppermint Oil — supports hormone balance, hot flushes and PMS.</div>
           <div class="product-footer"><span class="product-price">R120</span><button class="product-btn">View</button></div>
@@ -2769,7 +2739,6 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/Pink_White_and_Beige_Elegant_Salon__Spa_Instagram_Post_1-thumbnail-600x600.png" alt="Hot Flush Cooling Spray"/></div>
         <div class="product-info">
           <div class="product-category">Health & Wellness</div>
-          <span class="special-badge">✨ New</span>
           <div class="product-name">Hot Flush Cooling Spray 50ml</div>
           <div class="product-desc">Witch Hazel, Clary Sage, Lavender and Peppermint Oil — soothing cooling relief for hot flushes.</div>
           <div class="product-footer"><span class="product-price">R179</span><button class="product-btn">View</button></div>
@@ -3093,39 +3062,6 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Combos & Gifts" data-hide-after="2026-12-15T23:59:59+02:00" onclick="openModal('kerskous-bederf-combos.jpeg','Combos &amp; Gifts','Kerskous Perfume Bederf Combo','R199','A mini Christmas gift set with exclusive perfume scents: a 10ml perfume roller, matching 50ml hand wash, 50ml hand cream and a Vanilla lip balm — the hand wash and hand cream are matched to the perfume roller for a lovely scent experience. Choose your fragrance. Christmas labels differ from the regular minis. Limited quantities until 15 December 2026.','Mini gift combo','10ml perfume roller · 50ml hand wash · 50ml hand cream · Vanilla lip balm · Limited until 15 Dec',['Lente Lief – Peony &amp; Blomme','Sonsak Soet – Karamel &amp; Amber','Aloe Bries – Aloe &amp; Komkommer','Karooblom – Rooibos &amp; Vanilla','Granaatblom – Vrugte'])">
-        <div class="product-img"><img src="kerskous-bederf-combos.jpeg" alt="Pamperlang Kerskous Bederfies mini combos"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos &amp; Gifts</div>
-          <span class="special-badge">🎄 Christmas</span>
-          <div class="product-name">Kerskous Perfume Bederf Combo</div>
-          <div class="product-desc">10ml perfume roller, matching hand wash &amp; hand cream and a lip balm — a mini Christmas gift. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R199</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" data-hide-after="2026-12-15T23:59:59+02:00" onclick="openModal('kerskous-bederf-combos.jpeg','Combos &amp; Gifts','Kerskous Rooibos Bederf Combo','R299','A little box full of Pamperlang’s much-loved rooibos treats: 50ml shampoo, 50ml body wash, 50ml Room &amp; Linen spray, 30ml Revive Butter and 30ml Heel Balm. Christmas labels differ from the regular minis. Limited quantities until 15 December 2026.','Mini gift combo','50ml shampoo · 50ml body wash · 50ml Room &amp; Linen · 30ml Revive Butter · 30ml Heel Balm · Limited until 15 Dec')">
-        <div class="product-img"><img src="kerskous-bederf-combos.jpeg" alt="Pamperlang Kerskous Bederfies mini combos"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos &amp; Gifts</div>
-          <span class="special-badge">🎄 Christmas</span>
-          <div class="product-name">Kerskous Rooibos Bederf Combo</div>
-          <div class="product-desc">Shampoo, body wash, Room &amp; Linen, Revive Butter and Heel Balm in minis — a lovely Christmas gift. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R299</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" data-hide-after="2026-12-15T23:59:59+02:00" onclick="openModal('kerskous-bederf-combos.jpeg','Combos &amp; Gifts','Kerskous Trio Jar Bederf Combo','R180','Three lovely little jars to pamper yourself or someone else: 30ml Coffee Scrub, 30ml Heel Balm and 30ml Muscle Rub. Christmas labels differ from the regular minis. Limited quantities until 15 December 2026.','Mini gift combo','30ml Coffee Scrub · 30ml Heel Balm · 30ml Muscle Rub · Limited until 15 Dec')">
-        <div class="product-img"><img src="kerskous-bederf-combos.jpeg" alt="Pamperlang Kerskous Bederfies mini combos"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos &amp; Gifts</div>
-          <span class="special-badge">🎄 Christmas</span>
-          <div class="product-name">Kerskous Trio Jar Bederf Combo</div>
-          <div class="product-desc">Coffee Scrub, Heel Balm and Muscle Rub in three small jars — a small, pretty Christmas gift. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R180</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
       <div class="product-card" data-category="Combos & Gifts" onclick="openModal('https://media.portmoni.com/resized/69614/IMG_20250915_113254-thumbnail-600x600-95.jpg','Combos & Gifts','Guest Pack 1','R159','30ml Body Wash, Body Lotion & Shampoo — perfect for guest houses and lodges.','3 x 30ml','Body Wash · Body Lotion · Shampoo',['Rose','Lemongrass','Vanilla','Lavender','Aloe Cucumber','Cinnamon Blossom','Pink Peony','Elegant Grapefruit','Rose Vanilla','Cinnamon','Rooibos Extract','Milk & Honey'])">
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG_20250915_113254-thumbnail-600x600-95.jpg" alt="Guest Pack 1"/></div>
         <div class="product-info">
@@ -3170,7 +3106,6 @@
         <div class="product-img"><img src="vel-bederf-pakkie.jpeg" alt="Skincare Combo Pack"/></div>
         <div class="product-info">
           <div class="product-category">Combos & Gifts</div>
-          <span class="special-badge">✨ New</span>
           <div class="product-name">Skincare Combo Pack</div>
           <div class="product-desc">Face Wash Gel, Witch Hazel Toner, a microfiber cloth and 2 eye make-up remover sponges.</div>
           <div class="product-footer"><span class="product-price">R350</span><button class="product-btn">View</button></div>
@@ -3385,7 +3320,7 @@
             <button class="btn-primary" onclick="addToCartFromModal()" style="font-size:0.82rem;">+ Add to Order</button>
             <a id="modalWhatsapp" href="#" target="_blank" class="btn-whatsapp" style="font-size:0.78rem; padding:0.7rem 1.2rem;">
               <svg viewBox="0 0 24 24" width="15" height="15" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              Order Now
+              <span id="modalWhatsappLabel">Order Now</span>
             </a>
             <button class="btn-outline" onclick="closeModal()" style="border-color: var(--sand); color: var(--text-light); font-size:0.8rem;">Close</button>
           </div>
@@ -3399,6 +3334,19 @@
     document.querySelectorAll('[data-hide-after]').forEach(function(el) {
       if (Date.now() > new Date(el.getAttribute('data-hide-after')).getTime()) el.remove();
     });
+
+    // Push the header down to make room for the holiday notice
+    (function () {
+      function fit() {
+        const bar = document.getElementById('holidayNotice');
+        document.body.classList.toggle('has-notice', !!bar);
+        document.documentElement.style.setProperty('--notice-h', (bar ? bar.offsetHeight : 0) + 'px');
+      }
+      fit();
+      window.addEventListener('resize', fit);
+      window.addEventListener('load', fit);
+      if (document.fonts) document.fonts.ready.then(fit);
+    })();
 
     // ── FILTER ──
     let currentCategory = 'all';
@@ -3576,12 +3524,15 @@
       }
 
       updateWhatsAppLink(name, price, null);
+      markStock(name);
       document.getElementById('modalOverlay').classList.add('open');
       document.body.style.overflow = 'hidden';
     }
 
     function updateWhatsAppLink(name, price, fragrance) {
-      const msg = fragrance
+      const msg = SOLD_OUT.includes(name)
+        ? `Hi Riette! Is the *${name}* back in stock? I'd like to order it when it is.`
+        : fragrance
         ? `Hi Riette! I'd like to order the *${name}* (${fragrance}) at ${price}. Please let me know how to proceed.`
         : `Hi Riette! I'd like to order the *${name}* at ${price}. Please let me know how to proceed.`;
       document.getElementById('modalWhatsapp').href = `https://wa.me/27712305401?text=${encodeURIComponent(msg)}`;
@@ -3594,6 +3545,21 @@
 
     function closeModalOnOverlay(e) {
       if (e.target === document.getElementById('modalOverlay')) closeModal();
+    }
+
+    // Sold out at Pamperlang (Dec 2026) — take a name out of these lists when it is back
+    const SOLD_OUT = ['Collagen Capsules Packet 120', 'Pure Bovine Collagen Capsules 120'];
+    const SOLD_OUT_SIZES = { 'Castor Oil': ['200ml'] };
+    function markStock(name) {
+      const out = SOLD_OUT.includes(name);
+      const add = document.querySelector('#modalOverlay .modal-actions .btn-primary');
+      add.disabled = out;
+      add.textContent = out ? 'Sold out' : '+ Add to Order';
+      document.getElementById('modalWhatsappLabel').textContent = out ? 'Ask about stock' : 'Order Now';
+      document.querySelectorAll('#sizeSwatches .fragrance-swatch').forEach(function (b) {
+        const size = b.textContent.split(' — ')[0];
+        if ((SOLD_OUT_SIZES[name] || []).includes(size)) { b.disabled = true; b.textContent = size + ' — Sold out'; }
+      });
     }
 
     // ── CART ──
@@ -3737,9 +3703,7 @@
         if (item.fragrance) msg += ` — ${item.fragrance}`;
         msg += ` — ${item.price}\n`;
       });
-      if (window.MEGA_SALE_ON) msg += `\n🎄 Mega Sale (1 Nov – 6 Dec): please apply 20% off (not on Fairy Bags)`;
-      if (window.XMAS_OFFER_ON) msg += `\n🎁 Kersfees offer (15–30 Nov): if my order is R999+ after the Mega Sale discount, please include my free Floral Tote Bag`;
-      msg += `\nEstimated Total${window.MEGA_SALE_ON ? ' (before Mega Sale discount)' : ''}: R${total}`;
+      msg += `\nEstimated Total: R${total}`;
       if (deliveryType === 'delivery') msg += ` (+ delivery fee to be confirmed)`;
       msg += `\n\nThank you!`;
       return msg;
@@ -3937,21 +3901,6 @@ const backToTopBtn = document.getElementById('backToTop');
       });
     }
     initCountdowns();
-
-    // ── MEGA SALE (1 Nov – 6 Dec 2026): hide banner after the end date, add notes to the order ──
-    window.MEGA_SALE_ON = (function() {
-      const row = document.getElementById('mega-sale-row');
-      const on = Date.now() <= new Date('2026-12-06T23:59:59+02:00').getTime();
-      if (!on && row) row.remove();
-      const xo = document.getElementById('xmas-offer');
-      window.XMAS_OFFER_ON = Date.now() <= new Date('2026-11-30T23:59:59+02:00').getTime();
-      if (!window.XMAS_OFFER_ON && xo) xo.remove();
-      if (on) {
-        const note = document.querySelector('.cart-note');
-        if (note) note.innerHTML += '<br>🎄 Mega Sale: 20% off the whole range (not Fairy Bags) will be confirmed in your final price.';
-      }
-      return on;
-    })();
 
     // ── PRICE FILTER ──
     let currentPriceRange = 'all';
