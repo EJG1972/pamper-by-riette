@@ -63,6 +63,15 @@
     body.has-notice .hero { margin-top: calc(70px + var(--notice-h)); }
     @media (max-width: 768px) { body.has-notice .hero { margin-top: calc(62px + var(--notice-h)); } }
     html { scroll-padding-top: var(--notice-h, 0px); }
+    .special-badge.end-range { background: #eef0df; color: #56651c; border-color: #c3cc97; }
+    .eor-wrap { max-width: 900px; margin: 0 auto; }
+    .eor-wrap img { width: 100%; height: auto; border-radius: 14px; display: block; }
+    .eor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 18px 0; text-align: left; }
+    .eor-box { background: #fff; border: 1px solid #dfe3c8; border-radius: 12px; padding: 16px 18px; font-size: 14px; line-height: 1.6; color: #3b3b33; }
+    .eor-box h3 { font-size: 15px; color: #56651c; margin: 0 0 8px; }
+    .eor-box ul { margin: 0; padding-left: 18px; }
+    .eor-box h3 + ul + h3 { margin-top: 14px; }
+    .eor-intro { text-align: center; max-width: 700px; margin: 16px auto 0; font-size: 15px; line-height: 1.7; color: #3b3b33; }
     .special-badge.sold-out { background: #f6eaea; color: #9b3b3b; border-color: #e0b4b4; }
     .fragrance-swatch:disabled, .modal-actions .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
 
@@ -2158,6 +2167,44 @@
     </div>
   </section>
 
+  <!-- End of Range — Pamperlang announcement, Dec 2026 (kids range until end March 2027) -->
+  <section class="promo-banner-section" id="end-of-range" data-hide-after="2027-03-31T23:59:59+02:00" style="background: #f6f5ea;">
+    <div class="eor-wrap">
+      <img src="einde-van-reeks-2027.jpg" alt="End of Range — Pamperlang Skoonheid">
+      <p class="eor-intro"><strong>A new season, a fresh new look, new scent sensations!</strong><br>Pamperlang maak plek vir nuwe, verbeterde produkte, vars formules en heerlike nuwe geure. Dit beteken dat ons van ’n paar geliefde produkte, geure en groottes afskeid neem.<br><strong>Beskikbaar tot einde Januarie 2027, of tot voorraad op is.</strong></p>
+      <div class="eor-grid">
+        <div class="eor-box">
+          <h3>Produkte wat ons verlaat</h3>
+          <ul>
+            <li>Muscle Rub 100g pomp-bottel (daarna slegs 50g)</li>
+            <li>Die Legende Body Lotion</li>
+            <li>Die Legende Aftershave Cream</li>
+            <li>Liefling &amp; Legende 20ml pocket sprays (beperkte voorraad)</li>
+            <li>Selluliet Room</li>
+            <li>Hair Growth Oil (nuwe formule oppad!)</li>
+            <li>Body Mist</li>
+            <li>Kinderreeks (slegs tot einde Maart beskikbaar)</li>
+          </ul>
+        </div>
+        <div class="eor-box">
+          <h3>Geure wat ons groet</h3>
+          <ul>
+            <li>Lavender</li>
+            <li>Milk &amp; Honey Bath Range</li>
+          </ul>
+          <p style="margin:6px 0 0;">Goeie nuus: die Milk &amp; Honey Lip Balm bly deel van ons reeks! 💛</p>
+          <h3 style="margin-top:14px;">Reeds uitgefaseer</h3>
+          <ul>
+            <li>Nature Inspired Perfume 15ml</li>
+            <li>Bath Care Sample Packs 2 en 3</li>
+          </ul>
+        </div>
+      </div>
+      <p class="eor-intro">Moenie wag tot dit te laat is nie — kry jou gunstelinge voordat hulle finaal verdwyn.</p>
+      <p style="text-align:center;margin-top:14px;"><a class="product-btn" style="display:inline-block;text-decoration:none;padding:12px 22px;" href="https://wa.me/27712305401?text=Hallo%20Riette%21%20Ek%20wil%20graag%20van%20die%20End%20of%20Range%20produkte%20bestel." target="_blank" rel="noopener">WhatsApp Riette</a></p>
+    </div>
+  </section>
+
   <!-- Products -->
   <section class="products" id="products">
     <div class="text-center">
@@ -2260,6 +2307,7 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG-20260217-WA0013-thumbnail-600x600-95.jpg" alt="Body Mist"/></div>
         <div class="product-info">
           <div class="product-category">Bath & Body</div>
+          <span class="special-badge end-range">End of range</span>
           <div class="product-name">Body Mist 100ml</div>
           <div class="product-desc">Light fragrance mist to refresh and scent your skin — 5 beautiful scents.</div>
           <div class="product-footer"><span class="product-price">R125</span><button class="product-btn">View</button></div>
@@ -2431,6 +2479,7 @@
         <div class="product-img"><img src="product-card-16.jpeg" alt="Cellulite Cream"/></div>
         <div class="product-info">
           <div class="product-category">Facial Skincare</div>
+          <span class="special-badge end-range">End of range</span>
           <div class="product-name">Cellulite Cream 50g</div>
           <div class="product-desc">Caffeine-enriched cream to enhance circulation and tighten the appearance of skin.</div>
           <div class="product-footer"><span class="product-price">R159</span><button class="product-btn">View</button></div>
@@ -2563,6 +2612,7 @@
         <div class="product-img"><img src="product-card-01.jpeg" alt="Hair Growth Oil"/></div>
         <div class="product-info">
           <div class="product-category">Hair Care</div>
+          <span class="special-badge end-range">End of range — new formula coming</span>
           <div class="product-name">Hair Growth Oil 50ml</div>
           <div class="product-desc">Castor Oil, Jojoba and essential oils — promotes hair growth and nourishes the scalp.</div>
           <div class="product-footer"><span class="product-price">R189</span><button class="product-btn">View</button></div>
@@ -2574,6 +2624,7 @@
         <div class="product-img"><img src="muscle-rub-new-card.jpeg" alt="Muscle Rub"/></div>
         <div class="product-info">
           <div class="product-category">Health & Wellness</div>
+          <span class="special-badge end-range">100g pump — end of range</span>
           <div class="product-name">Muscle Rub</div>
           <div class="product-desc">Fast relief for tired, sore muscles — with Arnica, Camphor and Menthol. 50gr and 100gr.</div>
           <div class="product-footer"><span class="product-price">R115 – R159</span><button class="product-btn">View</button></div>
@@ -2788,6 +2839,7 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/LIP_BALM_GROUP-thumbnail-600x600-95.jpg" alt="Kids Lip Balm"/></div>
         <div class="product-info">
           <div class="product-category">Kids Collection</div>
+          <span class="special-badge end-range">Until end of March</span>
           <div class="product-name">Kids Lip Balm</div>
           <div class="product-desc">Fun and nourishing lip balm for little ones — gentle and safe for children.</div>
           <div class="product-footer"><span class="product-price">R50</span><button class="product-btn">View</button></div>
@@ -2798,7 +2850,7 @@
         <div class="product-img"><img src="kids-mermaid-silk.jpeg" alt="Pamperlang Kids Kids Mermaid Silk — Strawberry"/></div>
         <div class="product-info">
           <div class="product-category">Kids Collection</div>
-          <span class="special-badge">✨ New Look</span>
+          <span class="special-badge end-range">Until end of March</span>
           <div class="product-name">Kids Mermaid Silk — Strawberry</div>
           <div class="product-desc">🧜‍♀️ Strawberry-scented bubble bath, body wash, body lotion &amp; lip balm — combo R329.</div>
           <div class="product-footer"><span class="product-price">R50 – R329</span><button class="product-btn">View</button></div>
@@ -2809,7 +2861,7 @@
         <div class="product-img"><img src="kids-shark-splash.jpeg" alt="Pamperlang Kids Kids Shark Splash — Bubblegum"/></div>
         <div class="product-info">
           <div class="product-category">Kids Collection</div>
-          <span class="special-badge">✨ New Look</span>
+          <span class="special-badge end-range">Until end of March</span>
           <div class="product-name">Kids Shark Splash — Bubblegum</div>
           <div class="product-desc">🦈 Bubblegum-scented bubble bath, body wash, body lotion &amp; lip balm — combo R329.</div>
           <div class="product-footer"><span class="product-price">R50 – R329</span><button class="product-btn">View</button></div>
@@ -2820,6 +2872,7 @@
         <div class="product-img"><img src="product-card-39.jpeg" alt="Calm Roller"/></div>
         <div class="product-info">
           <div class="product-category">Kids Collection</div>
+          <span class="special-badge end-range">Until end of March</span>
           <div class="product-name">Kiddies Calm & Sleep Roller</div>
           <div class="product-desc">Gentle calming roller to help little ones relax and sleep better.</div>
           <div class="product-footer"><span class="product-price">R129</span><button class="product-btn">View</button></div>
@@ -2841,6 +2894,7 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/HAND__BODY_LOTION-thumbnail-600x600-95.jpg" alt="Die Legende Lotion"/></div>
         <div class="product-info">
           <div class="product-category">Men's Range</div>
+          <span class="special-badge end-range">End of range</span>
           <div class="product-name">Die Legende Hand & Body Lotion</div>
           <div class="product-desc">Premium Jojoba-enriched lotion from the Legends collection.</div>
           <div class="product-footer"><span class="product-price">R135</span><button class="product-btn">View</button></div>
@@ -2861,6 +2915,7 @@
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/AFTERSHAVE-thumbnail-600x600-95.jpg" alt="Aftershave Cream"/></div>
         <div class="product-info">
           <div class="product-category">Men's Range</div>
+          <span class="special-badge end-range">End of range</span>
           <div class="product-name">Die Legende Aftershave Cream 100ml</div>
           <div class="product-desc">Tea Tree Oil and essential oils — antibacterial aftershave that soothes and protects.</div>
           <div class="product-footer"><span class="product-price">R185</span><button class="product-btn">View</button></div>
@@ -2889,16 +2944,6 @@
       </div>
 
       <!-- PERFUMES -->
-      <div class="product-card" data-category="Perfumes" onclick="openModal('https://media.portmoni.com/resized/69614/PERFUME_GROUP_GCLPjOV-thumbnail-600x600-95.jpg','Perfumes','Nature Inspired Perfume 15ml','R159','Naturally inspired fragrances in a beautiful 15ml bottle — 5 unique scents to choose from.','15ml bottle','Natural fragrance · 5 unique scents · Beautiful bottle',['Peony &amp; Blomme','Karamel &amp; Amber','Aloe &amp; Komkommer','Rooibos &amp; Vanilla','Vrugte'])">
-        <div class="product-img"><img src="https://media.portmoni.com/resized/69614/PERFUME_GROUP_GCLPjOV-thumbnail-600x600-95.jpg" alt="Nature Inspired Perfume"/></div>
-        <div class="product-info">
-          <div class="product-category">Perfumes</div>
-          <div class="product-name">Nature Inspired Perfume 15ml</div>
-          <div class="product-desc">Naturally inspired fragrances — 5 beautiful scents in a 15ml bottle.</div>
-          <div class="product-footer"><span class="product-price">R159</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
       <div class="product-card" data-category="Perfumes" onclick="openModal('perfume-rollers-card.png','Perfumes','Perfume Rollers 10ml','R80','Your favourite natural-inspired scents in a handy 10ml roller — Jojoba oil base, alcohol free. Perfect for your handbag, car or travel.','10ml roller','Jojoba oil base · Alcohol free · Nature-inspired scents · Handbag friendly',['Lente Lief – Peony &amp; Blomme','Sonsak Soet – Karamel &amp; Amber','Aloe Bries – Aloe &amp; Komkommer','Karooblom – Rooibos &amp; Vanilla','Granaatblom – Vrugte'])">
         <div class="product-img"><img src="perfume-rollers-card.png" alt="Perfume Rollers"/></div>
         <div class="product-info">
@@ -2919,13 +2964,24 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Perfumes" onclick="openModal('https://media.portmoni.com/resized/69614/IMG-20260129-WA0009_edit_458274751602887-thumbnail-600x600-95.jpg','Perfumes','Die Legende Men\'s Inspired Perfume 20ml','R179','French-inspired pocket spray for men — lasts 6–8 hours. 5 bold masculine scents.','20ml pocket spray','Long-lasting · French fragrances · 6–8 hour wear',['One Million','Dunhill Blue','Sauvage','Dunhill Desire','Diesel Only the Brave'])">
+      <div class="product-card" data-category="Perfumes" onclick="openModal('https://media.portmoni.com/resized/69614/IMG-20260129-WA0009_edit_458274751602887-thumbnail-600x600-95.jpg','Perfumes','Die Legende Men\'s Inspired Perfume 20ml','R99','French-inspired pocket spray for men — lasts 6–8 hours. 5 bold masculine scents.','20ml pocket spray','Long-lasting · French fragrances · 6–8 hour wear',['One Million','Dunhill Blue','Sauvage','Dunhill Desire','Diesel Only the Brave'])">
         <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG-20260129-WA0009_edit_458274751602887-thumbnail-600x600-95.jpg" alt="Die Legende Men's Perfume"/></div>
         <div class="product-info">
           <div class="product-category">Perfumes</div>
+          <span class="special-badge end-range">End of range — limited stock</span>
           <div class="product-name">Die Legende Men's Inspired Perfume 20ml</div>
           <div class="product-desc">French-inspired pocket spray for men — lasts 6–8 hours. 5 bold masculine scents.</div>
-          <div class="product-footer"><span class="product-price">R179</span><button class="product-btn">View</button></div>
+          <div class="product-footer"><span class="product-price">R99</span><button class="product-btn">View</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-category="Perfumes" onclick="openModal('https://media.portmoni.com/resized/69614/IMG-20260129-WA0012_edit_458235965741392-thumbnail-600x600-95.jpg','Perfumes','Liefling Women\'s Inspired Perfume 20ml','R99','French-inspired pocket spray for women — lasts 6–8 hours. 5 stunning scents to choose from.','20ml pocket spray','Long-lasting · French fragrances · 6–8 hour wear',['Lady Million','Be Delicious','Good Girl','Si Armani','Bombshell'])">
+        <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG-20260129-WA0012_edit_458235965741392-thumbnail-600x600-95.jpg" alt="Liefling Women's Perfume"/></div>
+        <div class="product-info">
+          <div class="product-category">Perfumes</div>
+          <span class="special-badge end-range">End of range — limited stock</span>
+          <div class="product-name">Liefling Women's Inspired Perfume 20ml</div>
+          <div class="product-desc">French-inspired pocket spray for women — lasts 6–8 hours. 5 stunning scents.</div>
+          <div class="product-footer"><span class="product-price">R99</span><button class="product-btn">View</button></div>
         </div>
       </div>
 
@@ -3024,14 +3080,14 @@
         <div class="product-img"><img src="fairy-bag-sling-colours.jpeg" alt="Sling Fairy Bag in black, white, powder pink and sand"/></div>
         <div class="product-info">
           <div class="product-category">Combos & Gifts</div>
-          <span class="special-badge">✨ Sale</span>
+          <span class="special-badge sold-out">Sold out</span>
           <div class="product-name">Sling Fairy Bag</div>
           <div class="product-desc">Stylish sling bag for holidays, the beach and gifts — White, Sand or Black. Limited stock.</div>
           <div class="product-footer"><span class="product-price">R250 <s style="opacity:.55;font-weight:400;font-size:.85em">R350</s></span><button class="product-btn">View</button></div>
         </div>
       </div>
 
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-woven-photo.jpeg','Combos &amp; Gifts','Woven Style Fairy Bag Large','R299 (normally R399)','A tropical-style woven bag with rope handles — perfect for holidays, the beach and gifting. Choose your colour. The inner is randomly selected by the factory and cannot be hand-picked. Limited stock.','Large woven bag','Holiday &amp; festive season · Rope handles · Perfect gift · Limited stock · Inner randomly selected',['Sand','Navy','Grey','Red'])">
+      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-woven-photo.jpeg','Combos &amp; Gifts','Woven Style Fairy Bag Large','R299 (normally R399)','A tropical-style woven bag with rope handles — perfect for holidays, the beach and gifting. Choose your colour. The inner is randomly selected by the factory and cannot be hand-picked. Limited stock.','Large woven bag','Holiday &amp; festive season · Rope handles · Perfect gift · Limited stock · Inner randomly selected',['Navy','Grey','Red'])">
         <div class="product-img"><img src="fairy-bag-woven-photo.jpeg" alt="Woven Style Fairy Bag Large"/></div>
         <div class="product-info">
           <div class="product-category">Combos &amp; Gifts</div>
@@ -3042,7 +3098,7 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-croc-style.jpeg','Combos &amp; Gifts','Croc Style Fairy Bag','R220 (normally R250)','A trendy croc-style Fairy Bag — ideal for the beach, quick shopping trips or as a handy carry-all. 36 x 31 x 13 cm. Comes with a pack of 5 loose fun charms to decorate it. Choose your colour. Limited stock.','36 x 31 x 13 cm','Beach &amp; holiday · Perfect gift · Includes 5 loose charms · Limited stock',['Black','Grey','Red','Lime Green','Royal Blue','Purple','Turquoise','Nude White'])">
+      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-croc-style.jpeg','Combos &amp; Gifts','Croc Style Fairy Bag','R220 (normally R250)','A trendy croc-style Fairy Bag — ideal for the beach, quick shopping trips or as a handy carry-all. 36 x 31 x 13 cm. Comes with a pack of 5 loose fun charms to decorate it. Choose your colour. Limited stock.','36 x 31 x 13 cm','Beach &amp; holiday · Perfect gift · Includes 5 loose charms · Limited stock',['Red','Lime Green','Royal Blue'])">
         <div class="product-img"><img src="fairy-bag-croc-style.jpeg" alt="Croc Style Fairy Bag in 10 colours with a pack of 5 fun charms"/></div>
         <div class="product-info">
           <div class="product-category">Combos &amp; Gifts</div>
@@ -3060,26 +3116,6 @@
           <div class="product-name">Guest Pack 1</div>
           <div class="product-desc">30ml Body Wash, Body Lotion & Shampoo — perfect for guest houses.</div>
           <div class="product-footer"><span class="product-price">R159</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('https://media.portmoni.com/resized/69614/IMG_20250915_141945-thumbnail-600x600-95.jpg','Combos &amp; Gifts','Guest Pack 2','R179','30ml Body Wash, Body Lotion &amp; Shampoo plus a 30g Handmade Soap — perfect for guest houses.','4-piece set','Body Wash · Body Lotion · Shampoo · Handmade Soap',['Rose','Lemongrass','Vanilla','Lavender','Aloe Cucumber','Cinnamon Blossom','Pink Peony','Elegant Grapefruit','Rose Vanilla','Rooibos Extract','Milk &amp; Honey'])">
-        <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG_20250915_141945-thumbnail-600x600-95.jpg" alt="Guest Pack 2"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos & Gifts</div>
-          <div class="product-name">Guest Pack 2</div>
-          <div class="product-desc">30ml Body Wash, Lotion, Shampoo & Handmade Soap — perfect for guest houses.</div>
-          <div class="product-footer"><span class="product-price">R179</span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('https://media.portmoni.com/resized/69614/IMG_20250915_114118-thumbnail-600x600-95.jpg','Combos &amp; Gifts','Guest Pack 3','R165','30ml Body Wash, Body Lotion &amp; Shampoo plus 10g Bath Crystals — a lovely guest house gift set.','4-piece set','Body Wash · Body Lotion · Shampoo · Bath Crystals',['Rose','Lemongrass','Vanilla','Lavender','Aloe Cucumber','Cinnamon Blossom','Pink Peony','Elegant Grapefruit','Rose Vanilla','Rooibos Extract','Milk &amp; Honey'])">
-        <div class="product-img"><img src="https://media.portmoni.com/resized/69614/IMG_20250915_114118-thumbnail-600x600-95.jpg" alt="Guest Pack 3"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos & Gifts</div>
-          <div class="product-name">Guest Pack 3</div>
-          <div class="product-desc">30ml Body Wash, Lotion, Shampoo & Bath Crystals — a lovely guest house gift set.</div>
-          <div class="product-footer"><span class="product-price">R165</span><button class="product-btn">View</button></div>
         </div>
       </div>
 
@@ -3539,7 +3575,7 @@
     }
 
     // Sold out at Pamperlang (Dec 2026) — take a name out of these lists when it is back
-    const SOLD_OUT = ['Collagen Capsules Packet 120', 'Pure Bovine Collagen Capsules 120'];
+    const SOLD_OUT = ['Collagen Capsules Packet 120', 'Pure Bovine Collagen Capsules 120', 'Sling Fairy Bag'];
     const SOLD_OUT_SIZES = { 'Castor Oil': ['200ml'] };
     function markStock(name) {
       const out = SOLD_OUT.includes(name);
