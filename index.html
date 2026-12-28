@@ -2631,14 +2631,13 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Health & Wellness" onclick="openModal('product-card-18.jpeg','Health & Wellness','Castor Oil','R69 – R95','A miracle multi-use oil — promotes hair growth, moisturises skin, and nourishes nails.','50ml / 100ml / 200ml','Pure Castor Oil · Hair growth · Skin · Nails',null,[['50ml','R69'],['100ml','R95'],['200ml','R139']])">
+      <div class="product-card" data-category="Health & Wellness" onclick="openModal('product-card-18.jpeg','Health & Wellness','Castor Oil','R69 – R139','A miracle multi-use oil — promotes hair growth, moisturises skin, and nourishes nails.','50ml / 100ml / 200ml','Pure Castor Oil · Hair growth · Skin · Nails',null,[['50ml','R69'],['100ml','R95'],['200ml','R139']])">
         <div class="product-img"><img src="product-card-18.jpeg" alt="Castor Oil"/></div>
         <div class="product-info">
           <div class="product-category">Health & Wellness</div>
-          <span class="special-badge sold-out">200ml sold out</span>
           <div class="product-name">Castor Oil</div>
           <div class="product-desc">Multi-use miracle oil — promotes hair growth, moisturises skin and nails.</div>
-          <div class="product-footer"><span class="product-price">R69 – R95</span><button class="product-btn">View</button></div>
+          <div class="product-footer"><span class="product-price">R69 – R139</span><button class="product-btn">View</button></div>
         </div>
       </div>
 
@@ -2696,7 +2695,6 @@
         <div class="product-img"><img src="collagen-powder-capsules-photo.jpeg" alt="Pure Bovine Collagen Capsules 120"/></div>
         <div class="product-info">
           <div class="product-category">Health &amp; Wellness</div>
-          <span class="special-badge sold-out">Sold out</span>
           <div class="product-name">Pure Bovine Collagen Capsules 120</div>
           <div class="product-desc">120 capsules — stronger hair and nails, joint mobility, gut health and muscle maintenance.</div>
           <div class="product-footer"><span class="product-price">R320</span><button class="product-btn">View</button></div>
@@ -2707,7 +2705,6 @@
         <div class="product-img"><img src="collagen-capsules-packet-120.png" alt="Collagen Capsules Packet 120"/></div>
         <div class="product-info">
           <div class="product-category">Health &amp; Wellness</div>
-          <span class="special-badge sold-out">Sold out</span>
           <div class="product-name">Collagen Capsules Packet 120</div>
           <div class="product-desc">New lightweight packet format — the same trusted collagen capsules, resealable packaging.</div>
           <div class="product-footer"><span class="product-price">R245</span><button class="product-btn">View</button></div>
@@ -3575,8 +3572,8 @@
     }
 
     // Sold out at Pamperlang (Dec 2026) — take a name out of these lists when it is back
-    const SOLD_OUT = ['Collagen Capsules Packet 120', 'Pure Bovine Collagen Capsules 120', 'Sling Fairy Bag'];
-    const SOLD_OUT_SIZES = { 'Castor Oil': ['200ml'] };
+    const SOLD_OUT = ['Sling Fairy Bag'];
+    const SOLD_OUT_SIZES = {};
     function markStock(name) {
       const out = SOLD_OUT.includes(name);
       const add = document.querySelector('#modalOverlay .modal-actions .btn-primary');
