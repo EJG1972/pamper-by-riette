@@ -3073,39 +3073,6 @@
         </div>
       </div>
 
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-sling-colours.jpeg','Combos & Gifts','Sling Fairy Bag','R250 (normally R350)','Our first Holiday &amp; Festive Season product — a stylish, practical sling bag for holidays, the beach and gifting. Choose your bag colour. The strap (sling) is randomly selected by the factory and cannot be hand-picked. Limited stock.','Sling bag','Holiday &amp; festive season · Perfect gift · Limited stock · Strap randomly selected',['White','Sand','Black'])">
-        <div class="product-img"><img src="fairy-bag-sling-colours.jpeg" alt="Sling Fairy Bag in black, white, powder pink and sand"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos & Gifts</div>
-          <span class="special-badge sold-out">Sold out</span>
-          <div class="product-name">Sling Fairy Bag</div>
-          <div class="product-desc">Stylish sling bag for holidays, the beach and gifts — White, Sand or Black. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R250 <s style="opacity:.55;font-weight:400;font-size:.85em">R350</s></span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-woven-photo.jpeg','Combos &amp; Gifts','Woven Style Fairy Bag Large','R299 (normally R399)','A tropical-style woven bag with rope handles — perfect for holidays, the beach and gifting. Choose your colour. The inner is randomly selected by the factory and cannot be hand-picked. Limited stock.','Large woven bag','Holiday &amp; festive season · Rope handles · Perfect gift · Limited stock · Inner randomly selected',['Navy','Grey','Red'])">
-        <div class="product-img"><img src="fairy-bag-woven-photo.jpeg" alt="Woven Style Fairy Bag Large"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos &amp; Gifts</div>
-          <span class="special-badge">✨ Sale</span>
-          <div class="product-name">Woven Style Fairy Bag Large</div>
-          <div class="product-desc">Large woven bag with rope handles for holidays, the beach and gifts. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R299 <s style="opacity:.55;font-weight:400;font-size:.85em">R399</s></span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
-      <div class="product-card" data-category="Combos & Gifts" onclick="openModal('fairy-bag-croc-style.jpeg','Combos &amp; Gifts','Croc Style Fairy Bag','R220 (normally R250)','A trendy croc-style Fairy Bag — ideal for the beach, quick shopping trips or as a handy carry-all. 36 x 31 x 13 cm. Comes with a pack of 5 loose fun charms to decorate it. Choose your colour. Limited stock.','36 x 31 x 13 cm','Beach &amp; holiday · Perfect gift · Includes 5 loose charms · Limited stock',['Red','Lime Green','Royal Blue'])">
-        <div class="product-img"><img src="fairy-bag-croc-style.jpeg" alt="Croc Style Fairy Bag in 10 colours with a pack of 5 fun charms"/></div>
-        <div class="product-info">
-          <div class="product-category">Combos &amp; Gifts</div>
-          <span class="special-badge">✨ New</span>
-          <div class="product-name">Croc Style Fairy Bag</div>
-          <div class="product-desc">Trendy croc-style bag for the beach and shopping — with 5 loose fun charms. Limited stock.</div>
-          <div class="product-footer"><span class="product-price">R220 <s style="opacity:.55;font-weight:400;font-size:.85em">R250</s></span><button class="product-btn">View</button></div>
-        </div>
-      </div>
-
       <div class="product-card" data-category="Combos & Gifts" onclick="openModal('pl-guest-pack-1.jpg','Combos & Gifts','Guest Pack 1','R159','30ml Body Wash, Body Lotion & Shampoo — perfect for guest houses and lodges.','3 x 30ml','Body Wash · Body Lotion · Shampoo',['Rose','Lemongrass','Vanilla','Lavender','Aloe Cucumber','Cinnamon Blossom','Pink Peony','Elegant Grapefruit','Rose Vanilla','Cinnamon','Rooibos Extract','Milk & Honey'])">
         <div class="product-img"><img src="pl-guest-pack-1.jpg" alt="Guest Pack 1"/></div>
         <div class="product-info">
@@ -3584,7 +3551,7 @@
     }
 
     // Sold out at Pamperlang (Dec 2026) — take a name out of these lists when it is back
-    const SOLD_OUT = ['Sling Fairy Bag'];
+    const SOLD_OUT = [];
     const SOLD_OUT_SIZES = {};
     function markStock(name) {
       const out = SOLD_OUT.includes(name);
